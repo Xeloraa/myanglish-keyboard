@@ -1,0 +1,57 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local / machine-specific
+local.properties
+
+# Kotlin
+.kotlin/
+
+# IDE — IntelliJ / Android Studio / VS Code
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*~
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+outputs/
+bin/
+gen/
+out/
+
+# Signing / secrets — never commit
+*.jks
+*.keystore
+*.pem
+*.p12
+.env
+.env.*
+!.env.example
+secrets/
+credentials.*
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Crash / debug dumps
+hs_err_pid*.log
+replay_pid*.log
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

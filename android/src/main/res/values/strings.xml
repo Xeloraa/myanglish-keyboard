@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Myanglish Keyboard</string>
+    <string name="ime_name">Myanglish Keyboard</string>
+    <string name="subtype_en">English</string>
+    <string name="setup_title">Myanglish Keyboard</string>
+    <string name="setup_instructions">Enable the keyboard in Android Settings, then switch to it.</string>
+    <string name="setup_step_1">1. Tap Enable Keyboard below</string>
+    <string name="setup_step_2">2. Turn on \"Myanglish Keyboard\"</string>
+    <string name="setup_step_3">3. Switch input method (notification / globe key) and choose Myanglish Keyboard</string>
+    <string name="enable_keyboard">Enable Keyboard</string>
+    <string name="select_keyboard">Switch Keyboard</string>
+    <string name="test_hint">Type here to test the keyboard</string>
+    <string name="test_label">In-app test field</string>
+</resources>
