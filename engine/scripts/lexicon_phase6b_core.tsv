@@ -1,0 +1,192 @@
+# Project-authored Phase 6B development rows. Not an imported dictionary.
+ahni	အနီ	color	S	C	red
+ahwah	အဝါ	color	S	C	yellow
+ahsein	အစိမ်း	color	S	C	green
+ahpyu	အဖြူ	color	S	C	white
+ahnet	အနက်	color	S	C	black
+ahpya	အပြာ	color	S	C	blue
+ahleimaw	အလိမ္မော်	color	S	C	orange color
+ahniyaung	အနီရောင်	color	S	C	red color
+ahwahyaung	အဝါရောင်	color	S	C	yellow color
+ahseinyaung	အစိမ်းရောင်	color	S	C	green color
+ahpyuyaung	အဖြူရောင်	color	S	C	white color
+ahnetyaung	အနက်ရောင်	color	S	C	black color
+ahpyayaung	အပြာရောင်	color	S	C	blue color
+shweyaung	ရွှေရောင်	color	S	C	gold color
+ngweyaung	ငွေရောင်	color	S	C	silver color
+miikhoy	မီးခိုး	color	S	C	gray
+miikhoyyaung	မီးခိုးရောင်	color	S	C	gray color
+khayanyaung	ခရမ်းရောင်	color	S	C	purple
+ahnee	အနီ	color	S	V	ae of ahni	ahni
+ahpyuu	အဖြူ	color	S	V	doubled u of ahpyu	ahpyu
+kyaah	ကျား	animal	S	C	tiger
+sone	ဆင်	animal	S	C	elephant; son omitted (English)
+myauk	မျောက်	animal	S	C	monkey
+youn	ယုန်	animal	S	C	rabbit
+weatwun	ဝက်ဝံ	animal	S	C	bear
+thaminn	သမင်	animal	S	C	deer; htamin remains rice
+kyaahlay	ကျားလေး	animal	S	C	tiger cub
+sonelay	ဆင်လေး	animal	S	C	young elephant
+myauklay	မျောက်လေး	animal	S	C	young monkey
+younlay	ယုန်လေး	animal	S	C	young rabbit
+hngetgyi	ငှက်ကြီး	animal	S	C	big bird
+hngetmee	ငှက်မ	animal	S	C	hen bird
+kyatmee	ကြက်မ	animal	S	C	hen
+kyathtii	ကြက်ထီး	animal	S	C	rooster
+nwarmee	နွားမ	animal	S	C	cow
+nwarhtii	နွားထီး	animal	S	C	bull
+weathtii	ဝက်ထီး	animal	S	C	boar
+ngarrgyi	ငါးကြီး	animal	S	C	big fish
+ngarrlay	ငါးလေး	animal	S	C	little fish
+pazungyi	ပုစွန်ကြီး	animal	S	C	big shrimp
+mwayegyi	မြွေကြီး	animal	S	C	big snake
+sikelay	ဆိတ်လေး	animal	S	C	kid goat
+khwegyi	ခွေးကြီး	animal	S	C	big dog
+kyonggyi	ကြောင်ကြီး	animal	S	C	big cat
+pinlelngarr	ပင်လယ်ငါး	animal	S	C	sea fish
+kyaahh	ကျား	animal	S	V	doubled h of kyaah	kyaah
+sonee	ဆင်	animal	S	V	doubled e of sone	sone
+ahpin	အပင်	plant	S	C	plant
+panpin	ပန်းပင်	plant	S	C	flower plant
+myak	မြက်	plant	S	C	grass
+myakpin	မြက်ပင်	plant	S	C	grass plant
+ohnpin	အုန်းပင်	plant	S	C	coconut tree
+thayetpin	သရက်ပင်	plant	S	C	mango tree
+hngetpyawpin	ငှက်ပျောပင်	plant	S	C	banana plant
+wah	ဝါး	plant	S	C	bamboo
+wahpin	ဝါးပင်	plant	S	C	bamboo plant
+thitywat	သစ်ရွက်	plant	S	C	leaf
+panyi	ပန်းကြီး	plant	S	C	big flower
+thitgyi	သစ်ကြီး	plant	S	C	big tree
+ahpinlay	အပင်လေး	plant	S	C	little plant
+panpinlay	ပန်းပင်လေး	plant	S	C	little flower plant
+letnyo	လက်ညှိုး	body	S	C	index finger
+chyetaung	ခြေထောက်	body	S	C	leg
+leikpine	လည်ပင်း	body	S	C	neck
+sonpin	ဆံပင်	body	S	C	hair
+aayay	အရေ	body	S	C	skin
+ayoe	အရိုး	body	S	C	bone
+hnalone	နှလုံး	body	S	C	heart
+aathwe	အသည်း	body	S	C	liver
+kyaukkap	ကျောက်ကပ်	body	S	C	kidney
+myetkhone	မျက်ခုံး	body	S	C	eyebrow
+myetlone	မျက်လုံး	body	S	C	eyeball
+pah	ပါး	body	S	C	cheek
+kharr	ခါး	body	S	C	waist; khana omitted (ambiguous)
+chyepate	ခြေဖဝါး	body	S	C	sole
+lettkhone	လက်ကောက်	body	S	C	wrist
+khounggyi	ခေါင်းကြီး	body	S	C	big head
+lettgyi	လက်ကြီး	body	S	C	big hand
+chyegyi	ခြေကြီး	body	S	C	big foot
+sonpingyi	ဆံပင်ကြီး	body	S	C	long hair
+sonpinshay	ဆံပင်ရှည်	body	S	C	long hair alt
+sonpintoh	ဆံပင်တို	body	S	C	short hair
+wutson	ဝတ်စုံ	clothing	S	C	outfit; standalone wut omitted (English slang)
+baungbee	ဘောင်းဘီ	clothing	S	C	pants
+tishut	တီရှပ်	clothing	S	C	t-shirt loanword
+jakin	ဂျာကင်	clothing	S	C	jacket loanword
+puwah	ပုဝါ	clothing	S	C	shawl
+moeka	မိုးကာ	clothing	S	C	raincoat
+ainkjigyi	အင်္ကျီကြီး	clothing	S	C	big shirt
+longyigyi	လုံချည်ကြီး	clothing	S	C	big longyi
+phanatgyi	ဖိနပ်ကြီး	clothing	S	C	big shoe
+phanatlay	ဖိနပ်လေး	clothing	S	C	small shoe
+uhotelay	ဦးထုပ်လေး	clothing	S	C	small hat
+baungbeegyi	ဘောင်းဘီကြီး	clothing	S	C	big pants
+wutsonkaung	ဝတ်စုံကောင်း	clothing	S	C	nice outfit
+tishutt	တီရှပ်	clothing	S	V	doubled t of tishut	tishut
+jakinn	ဂျာကင်	clothing	S	V	doubled n of jakin	jakin
+ahnikarr	အနီကား	color	S	C	red car
+ahpyukarr	အဖြူကား	color	S	C	white car
+ahnetkarr	အနက်ကား	color	S	C	black car
+ahseinain	အစိမ်းအင်္ကျီ	color	S	C	green shirt
+ahpyuain	အဖြူအင်္ကျီ	color	S	C	white shirt
+kyaahkyauk	ကျားကြောက်	animal	S	C	fear tigers
+khwekyauk	ခွေးကြောက်	animal	S	C	fear dogs
+mwayekyauk	မြွေကြောက်	animal	S	C	fear snakes
+sonechin	ဆင်ချင်	animal	S	C	want an elephant
+younchin	ယုန်ချင်	animal	S	C	want a rabbit
+ahpinwel	အပင်ဝယ်	plant	S	C	buy a plant
+panpinwel	ပန်းပင်ဝယ်	plant	S	C	buy a flower plant
+baungbeewut	ဘောင်းဘီဝတ်	clothing	S	C	wear pants
+ainkjiwut	အင်္ကျီဝတ်	clothing	S	C	wear a shirt
+longyiwut	လုံချည်ဝတ်	clothing	S	C	wear a longyi
+phanatwut	ဖိနပ်ဝတ်	clothing	S	C	wear shoes
+moekawut	မိုးကာဝတ်	clothing	S	C	wear a raincoat
+yaykhethada	ရေခဲသေတ္တာ	household	S	C	refrigerator
+maikrowae	မိုက်ခရိုဝေ့	household	S	C	microwave loanword
+eakon	အဲယားကွန်း	household	S	C	air-con loanword; aircon English omitted
+awutshawsat	အဝတ်လျှော်စက်	household	S	C	washing machine
+almari	အယ်လ်မာရီ	household	S	C	cupboard loanword
+khoungaone	ခေါင်းအုံး	household	S	C	pillow
+eiksaung	အိပ်စောင်	household	S	C	blanket; saung remains wait
+hmanpyin	မှန်ပြင်	household	S	C	mirror
+sapya	ဆပ်ပြာ	household	S	C	soap
+thotepuwa	သုတ်ပဝါ	household	S	C	towel
+thwatitehtan	သွားတိုက်တံ	household	S	C	toothbrush
+thwatitehsay	သွားတိုက်ဆေး	household	S	C	toothpaste
+yaychokhann	ရေချိုးခန်း	household	S	C	bathroom
+eikkhann	အိပ်ခန်း	household	S	C	bedroom
+eayakhann	ဧည့်ခန်း	household	S	C	living / guest room
+miiphokhann	မီးဖိုခန်း	household	S	C	kitchen
+tadarr	တံခါး	household	S	C	door; tandar remains bridge
+narbann	နံရံ	household	S	C	wall
+kyanpyin	ကြမ်းပြင်	household	S	C	floor
+myethnarkyet	မျက်နှာကျက်	household	S	C	ceiling
+sakhwe	စားခွက်	household	S	C	bowl
+hsuunlay	ဇွန်းလေး	household	S	C	small spoon
+saatkhwe	ဆန်ခွက်	household	S	C	rice bowl
+hinkhwe	ဟင်းခွက်	household	S	C	curry bowl
+yaykwegyi	ရေခွက်ကြီး	household	S	C	big water cup
+pwegyi	ပွဲကြီး	household	S	C	big platter
+eikyalay	အိပ်ရာလေး	household	S	C	small bed
+eikyagyi	အိပ်ရာကြီး	household	S	C	big bed
+sapyingyi	စားပွဲကြီး	household	S	C	big dining table
+pankangyi	ပန်ကာကြီး	household	S	C	big fan
+miipholay	မီးဖိုလေး	household	S	C	small stove
+yayohgyi	ရေအိုးကြီး	household	S	C	big water pot
+thantshinyaylote	သန့်ရှင်းရေးလုပ်	household	S	C	do the cleaning
+tadarrphwint	တံခါးဖွင့်	household	S	C	open the door
+tadarrpite	တံခါးပိတ်	household	S	C	close the door
+pyatinpaukphwint	ပြတင်းပေါက်ဖွင့်	household	S	C	open the window
+pyatinpaukpite	ပြတင်းပေါက်ပိတ်	household	S	C	close the window
+eakonphwint	အဲယားကွန်းဖွင့်	household	S	C	turn on the air-con
+eakonpite	အဲယားကွန်းပိတ်	household	S	C	turn off the air-con
+pankanphwint	ပန်ကာဖွင့်	household	S	C	turn on the fan
+pankanpite	ပန်ကာပိတ်	household	S	C	turn off the fan
+yaykhethadaa	ရေခဲသေတ္တာ	household	S	V	doubled a of yaykhethada	yaykhethada
+eakonn	အဲယားကွန်း	household	S	V	doubled n of eakon	eakon
+beelay	ဘဲလေး	animal	S	C	duckling; belay omitted (ဘယ် Ambiguous)
+kyatlay	ကြက်လေး	animal	S	C	chick
+nwarlaygyi	နွားလေးကြီး	animal	S	C	big calf informal
+weatlaygyi	ဝက်လေးကြီး	animal	S	C	big piglet informal
+hngetkaung	ငှက်ကောင်း	animal	S	C	nice bird
+khwekaung	ခွေးကောင်း	animal	S	C	good dog
+kyongkaung	ကြောင်ကောင်း	animal	S	C	good cat
+sikelaychin	ဆိတ်လေးချင်	animal	S	C	want a kid goat
+thitpinlay	သစ်ပင်လေး	plant	S	C	little tree
+myaklay	မြက်လေး	plant	S	C	little grass
+ohnthigyi	အုန်းသီးကြီး	plant	S	C	big coconut
+thitywatlay	သစ်ရွက်လေး	plant	S	C	little leaf
+wahgyi	ဝါးကြီး	plant	S	C	big bamboo
+panhlakaung	ပန်းလှကောင်း	plant	S	C	a nice pretty flower
+longyikaung	လုံချည်ကောင်း	clothing	S	C	nice longyi
+ainkjikaung	အင်္ကျီကောင်း	clothing	S	C	nice shirt
+phanatkaung	ဖိနပ်ကောင်း	clothing	S	C	nice shoes
+uhotekaung	ဦးထုပ်ကောင်း	clothing	S	C	nice hat
+baungbeekaung	ဘောင်းဘီကောင်း	clothing	S	C	nice pants
+tishutwut	တီရှပ်ဝတ်	clothing	S	C	wear a t-shirt
+jakinwut	ဂျာကင်ဝတ်	clothing	S	C	wear a jacket
+puwahwut	ပုဝါဝတ်	clothing	S	C	wear a shawl
+wutsonwut	ဝတ်စုံဝတ်	clothing	S	C	wear an outfit
+lettkhonewut	လက်ကောက်ဝတ်	clothing	S	C	wear a bracelet
+myetloneshi	မျက်လုံးရှိ	body	S	C	has eyes
+hnaloneshi	နှလုံးရှိ	body	S	C	has a heart
+sonpinhnatpar	ဆံပင်ညှပ်ပါ	body	S	C	please cut hair
+chyetaungna	ခြေထောက်နာ	body	S	C	leg pain
+lettna	လက်နာ	body	S	C	hand pain
+khoungnatal	ခေါင်းနာတေလ်	body	S	C	head hurts
+ahniyaungwut	အနီရောင်ဝတ်	color	S	C	wear red
+ahpyuyaungwut	အဖြူရောင်ဝတ်	color	S	C	wear white
+ahnetyaungwut	အနက်ရောင်ဝတ်	color	S	C	wear black
+shweyaunghla	ရွှေရောင်လှ	color	S	C	pretty gold color

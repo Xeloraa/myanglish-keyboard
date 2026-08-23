@@ -1,0 +1,474 @@
+# Project-authored Phase 6B development rows. Not an imported dictionary.
+khay	ခဲ့	particle	N	C	past ခဲ့; incomplete alone
+loe	လို့	particle	N	C	because/so လို့; incomplete alone
+saryin	စားရင်	phrase	S	C	if eat
+thwayin	သွားရင်	phrase	S	C	if go
+loteyin	လုပ်ရင်	phrase	S	C	if do
+pyawyin	ပြောရင်	phrase	S	C	if say
+phatyin	ဖတ်ရင်	phrase	S	C	if read
+eikyin	အိပ်ရင်	phrase	S	C	if sleep
+welyin	ဝေလ်ရင်	phrase	S	C	if buy
+payyin	ပေးရင်	phrase	S	C	if give
+twayyin	တွေ့ရင်	phrase	S	C	if meet
+yaukyin	ရောက်ရင်	phrase	S	C	if arrive
+laparyin	လာရင်	phrase	S	C	if come
+hoteyin	ဟုတ်ရင်	phrase	S	C	if yes
+mahoteyin	မဟုတ်ရင်	phrase	S	C	if not
+mashiyin	မရှိရင်	phrase	S	C	if not have
+masaryin	မစားရင်	phrase	S	C	if not eat
+mathwayin	မသွားရင်	phrase	S	C	if not go
+maloteyin	မလုပ်ရင်	phrase	S	C	if not do
+sarloe	စားလို့	phrase	S	C	because eat
+thwaloe	သွားလို့	phrase	S	C	because go
+loteloe	လုပ်လို့	phrase	S	C	because do
+pyawloe	ပြောလို့	phrase	S	C	because say
+sarloeyatal	စားလို့ရတေလ်	phrase	S	C	can eat
+thwaloeyatal	သွားလို့ရတေလ်	phrase	S	C	can go
+loteloeyatal	လုပ်လို့ရတေလ်	phrase	S	C	can do
+sarkhay	စားခဲ့	phrase	S	C	ate
+thwakhay	သွားခဲ့	phrase	S	C	went
+lotekhay	လုပ်ခဲ့	phrase	S	C	did
+pyawkhay	ပြောခဲ့	phrase	S	C	said
+sarnaytal	စားနေတေလ်	phrase	S	C	is eating
+thwanaytal	သွားနေတေလ်	phrase	S	C	is going
+lotenaytal	လုပ်နေတေလ်	phrase	S	C	is doing
+pyawnaytal	ပြောနေတေလ်	phrase	S	C	is speaking
+eiknaytal	အိပ်နေတေလ်	phrase	S	C	is sleeping
+phatnaytal	ဖတ်နေတေလ်	phrase	S	C	is reading
+kyinaytal	ကြည့နေတေလ်	phrase	S	C	is watching
+welnaytal	ဝေလ်နေတေလ်	phrase	S	C	is buying
+sarsaya	စားစရာ	phrase	S	C	something to eat
+thauksaya	သောက်စရာ	phrase	S	C	something to drink
+wutsaya	ဝတ်စရာ	phrase	S	C	something to wear
+htainsaya	ထိုင်စရာ	phrase	S	C	somewhere to sit
+eiksaya	အိပ်စရာ	phrase	S	C	somewhere to sleep
+chitsaya	ချစ်စရာ	phrase	S	C	lovable cute
+biteksar	ဗိုက်ဆာ	health	S	C	hungry
+yaysar	ရေဆာ	health	S	C	thirsty
+pinpan	ပင်ပန်း	health	S	C	tired
+pinpantal	ပင်ပန်းတေလ်	phrase	S	C	I am tired
+mawtal	မောတေလ်	phrase	S	C	I am exhausted
+wutal	ဝတေလ်	phrase	S	C	is plump
+peinatal	ပိန်တေလ်	phrase	S	C	is thin
+thektha	သက်သာ	health	S	C	relieved
+nunyan	နူးညံ့	adjective	S	C	soft gentle
+thantshin	သန့်ရှင်း	adjective	S	C	clean
+titcho	တစ်ချို့	number	S	C	some
+ahmyarahpya	အများအပြား	number	S	C	many various
+naukpine	နောက်ပိုင်း	place	S	C	later part
+ashaepine	အရှေ့ပိုင်း	place	S	C	front part
+shway	ရွှေ့	verb	S	C	move
+hle	လှည့်	verb	S	C	turn
+hlethwa	လှည့်သွား	verb	S	C	turn and go
+tet	တက်	verb	S	C	go up
+hsin	ဆင်း	verb	S	C	go down
+tetthwa	တက်သွား	verb	S	C	went up
+hsinthwa	ဆင်းသွား	verb	S	C	went down
+pyitt	ပစ်	verb	S	C	throw; pyit remains happen
+phann	ဖမ်း	verb	S	C	catch
+hlwat	လွှတ်	verb	S	C	release
+phonee	ဖုံး	verb	S	C	cover; phone remains ဖုန်း
+thwin	သွင်း	verb	S	C	put in
+htote	ထုတ်	verb	S	C	take out
+htothwin	ထိုးသွင်း	verb	S	C	insert
+thantshinyay	သန့်ရှင်းရေး	noun	S	C	cleaning
+sarsayagyi	စားစရာကြီး	food	S	C	a big meal item
+yaykwe	ရေခွက်	noun	S	C	water cup
+yayoh	ရေအိုး	noun	S	C	water pot
+wutpar	ဝတ်ပါ	phrase	S	C	please wear
+tetpar	တက်ပါ	phrase	S	C	please go up
+hsinpar	ဆင်းပါ	phrase	S	C	please go down
+shwaypar	ရွှေ့ပါ	phrase	S	C	please move
+hlepar	လှည့်ပါ	phrase	S	C	please turn
+phannpar	ဖမ်းပါ	phrase	S	C	please catch
+htotepar	ထုတ်ပါ	phrase	S	C	please take out
+thwinpar	သွင်းပါ	phrase	S	C	please put in
+geimchin	ဂိမ်းချင်	phrase	S	C	want to game
+yaykuuchin	ရေကူးချင်	phrase	S	C	want to swim
+thachinnsochin	သီချင်းဆိုချင်	phrase	S	C	want to sing
+yokehsinchin	ရုပ်ရှင်ချင်	phrase	S	C	want a movie
+tivikyichin	တီဗီကြည့်ချင်	phrase	S	C	want to watch TV
+baullonechin	ဘောလုံးချင်	phrase	S	C	want football
+thingyanchin	သင်္ကြန်ချင်	phrase	S	C	want Thingyan
+ahluchin	အလှူချင်	phrase	S	C	want to donate
+shikhopar	ရှိခိုးပါ	phrase	S	C	please pay respect
+ahlupar	အလှူပါ	phrase	S	C	here is a donation
+kammkaungtal	ကံကောင်းတေလ်	phrase	S	C	that is lucky
+kammsotetal	ကံဆိုးတေလ်	phrase	S	C	that is unlucky
+ayaypaupar	အရေးပေါ်ပါ	phrase	S	C	this is an emergency
+antarayshi	အန္တရာယ်ရှိ	phrase	S	C	there is danger
+chetchinlar	ချက်ချင်းလာ	phrase	S	C	come immediately
+chetchinthwa	ချက်ချင်းသွား	phrase	S	C	go immediately
+yeekhawpar	ရဲခေါ်ပါ	phrase	S	C	please call the police
+miithatkhaw	မီးသတ်ခေါ်	phrase	S	C	call the fire service
+biteksartal	ဗိုက်ဆာတေလ်	phrase	S	C	I am hungry
+yaysartal	ရေဆာတေလ်	phrase	S	C	I am thirsty
+thekthatal	သက်သာတေလ်	phrase	S	C	I feel better
+gyapanthwa	ဂျပန်သွား	travel	S	C	go to Japan
+htaingthwa	ထိုင်းသွား	travel	S	C	go to Thailand
+eindiyathwa	အိန္ဒိယသွား	travel	S	C	go to India
+inlethwa	အင်းလေးသွား	travel	S	C	go to Inle
+ngapalithwa	ငပလီသွား	travel	S	C	go to Ngapali
+thachinnsopar	သီချင်းဆိုပါ	phrase	S	C	please sing
+baullonepar	ဘောလုံးပါ	phrase	S	C	football too
+geimpar	ဂိမ်းပါ	phrase	S	C	the game too
+doktakhaw	ဒေါက်တာခေါ်	health	S	C	call the doctor
+ngwetinpar	ငွေသွင်းပါ	phrase	S	C	please deposit
+ngwehtotepar	ငွေထုတ်ပါ	phrase	S	C	please withdraw
+sonpinshaytal	ဆံပင်ရှည်တေလ်	phrase	S	C	hair is long
+sonpintohtal	ဆံပင်တိုတေလ်	phrase	S	C	hair is short
+chet	ချက်	verb	S	C	to cook
+chethin	ချက်ဟင်း	food	S	C	cook curry
+chethtamin	ချက်ထမိန်း	food	S	C	cook rice
+htaminchet	ထမိန်းချက်	food	S	C	cooked rice meal
+hinchet	ဟင်းချက်	food	S	C	cook a dish
+kyawhtamin	ကြော်ထမိန်း	food	S	C	fry rice
+thokehtamin	သုပ်ထမိန်း	food	S	C	rice salad
+sarthauksine	စားသောက်ဆိုင်	food	S	C	restaurant
+sarthauksinewin	စားသောက်ဆိုင်ဝင်	food	S	C	enter a restaurant
+sarthauk	စားသောက်	food	S	C	eat and drink
+minyu	မီနူး	food	S	C	menu loanword; menu English omitted
+ngweshin	ငွေရှင်း	food	S	C	settle the bill
+ahatha	အရသာ	food	S	C	taste
+ahathakaung	အရသာကောင်း	food	S	C	tasty
+ahathasote	အရသာဆိုး	food	S	C	bad taste
+satpyit	စပ်ဖြစ်	food	S	C	is spicy
+chawpyit	ချိုဖြစ်	food	S	C	is sweet
+khanpyit	ခါးဖြစ်	food	S	C	is bitter
+sarchinmyar	စားချင်များ	food	S	C	want to eat a lot
+thaukchinmyar	သောက်ချင်များ	food	S	C	want to drink a lot
+hinlay	ဟင်းလေး	food	S	C	little curry
+hingyi	ဟင်းကြီး	food	S	C	big curry
+montgyi	မုန့်ကြီး	food	S	C	big snack
+sarthauksinee	စားသောက်ဆိုင်	food	S	V	ee of sarthauksine	sarthauksine
+thincha	သင်္ချာ	school	S	C	mathematics
+ingaleik	အင်္ဂလိပ်	school	S	C	English language; english omitted
+thippan	သိပ္ပံ	school	S	C	science
+yazawin	ရာဇဝင်	school	S	C	history
+pathawi	ပထဝီ	school	S	C	geography
+datu	ဓာတု	school	S	C	chemistry
+yupebade	ရူပဗေဒ	school	S	C	physics
+zibawa	ဇီဝဗေဒ	school	S	C	biology
+thinkhansar	သင်ခန်းစာ	school	S	C	lesson
+sakyaytite	စာကြည့်တိုက်	school	S	C	library
+saamayphyae	စာမေးပွဲဖြေ	school	S	C	sit an exam
+saamayaung	စာမေးပွဲအောင်	school	S	C	pass an exam
+atann	အတန်း	school	S	C	class year; tann remains class
+atanngyi	အတန်းကြီး	school	S	C	senior class
+atannlay	အတန်းလေး	school	S	C	junior class
+kyaungkhann	ကျောင်းခန်း	school	S	C	classroom
+takkatholay	တက္ကသိုလ်လေး	school	S	C	small university
+takkathogyi	တက္ကသိုလ်ကြီး	school	S	C	big university
+takkathowin	တက္ကသိုလ်ဝင်	school	S	C	enter university
+takkathothwa	တက္ကသိုလ်သွား	school	S	C	go to university
+baupinya	ဘွဲ့ရ	school	S	C	graduate
+thinchakaung	သင်္ချာကောင်း	school	S	C	good at math
+ingaleikkaung	အင်္ဂလိပ်ကောင်း	school	S	C	good at English
+pyinnyashi	ပညာရှိ	school	S	C	educated person
+saaphatnay	စာဖတ်နေ	school	S	C	is reading
+einsaakaung	အိမ်စာကောင်း	school	S	C	good homework
+kawlij	ကောလိပ်	school	S	C	college loanword; college omitted
+kawlijwin	ကောလိပ်ဝင်	school	S	C	enter college
+thinchaee	သင်္ချာ	school	S	V	ee of thincha	thincha
+ingaleikk	အင်္ဂလိပ်	school	S	V	doubled k of ingaleik	ingaleik
+yonehtwat	ရုံးထွက်	work	S	C	leave the office
+yonewin	ရုံးဝင်	work	S	C	enter the office
+lasarkaung	လစာကောင်း	work	S	C	good salary
+lasarnashae	လစာနည်း	work	S	C	low salary
+asiwaygyi	အလုပ်အကိုင်ကြီး	work	S	C	big business
+painshinlote	ပိုင်ရှင်လုပ်	work	S	C	act as owner
+wunhtankaung	ဝန်ထမ်းကောင်း	work	S	C	good staff
+alotepwe	အလုပ်ပွဲ	work	S	C	work event
+laaptop	လက်တော့ပ်	tech	S	C	laptop loanword; laptop English omitted
+taapleat	တက်ဘလက်	tech	S	C	tablet loanword; tablet omitted
+kiboad	ကီးဘုတ်	tech	S	C	keyboard loanword; keyboard omitted
+printa	ပရင်တာ	tech	S	C	printer loanword; printer omitted
+phail	ဖိုင်	tech	S	C	file loanword; file English omitted
+pholda	ဖိုလ်ဒါ	tech	S	C	folder loanword; folder omitted
+wabsite	ဝက်ဘ်ဆိုက်	tech	S	C	website loanword; website omitted
+sapwea	ဆော့ဖ်ဝဲ	tech	S	C	software loanword
+hatwea	ဟာ့ဒ်ဝဲ	tech	S	C	hardware loanword
+skrinshot	စကရင်ရှော့	tech	S	C	screenshot loanword
+taip	ရိုက်	tech	S	C	type / key in; type English omitted
+klik	နှိပ်	tech	S	C	click / press; click omitted
+phailphwint	ဖိုင်ဖွင့်	tech	S	C	open a file
+phailpite	ဖိုင်ပိတ်	tech	S	C	close a file
+phailpazo	ဖိုင်ပို့	tech	S	C	send a file
+laaptopgyi	လက်တော့ပ်ကြီး	tech	S	C	big laptop
+laaptoplay	လက်တော့ပ်လေး	tech	S	C	small laptop
+wabsitekyi	ဝက်ဘ်ဆိုက်ကြည့်	tech	S	C	look at a website
+wifiphwint	ဝိုင်ဖိုင်ဖွင့်	tech	S	C	turn on wifi
+wifipite	ဝိုင်ဖိုင်ပိတ်	tech	S	C	turn off wifi
+phonephwint	ဖုန်းဖွင့်	tech	S	C	turn on the phone
+phonepite	ဖုန်းပိတ်	tech	S	C	turn off the phone
+phonetaip	ဖုန်းရိုက်	tech	S	C	type on the phone
+videokhaw	ဗီဒီယိုခေါ်	tech	S	C	video call
+laaptopp	လက်တော့ပ်	tech	S	V	doubled p of laaptop	laaptop
+wabsitee	ဝက်ဘ်ဆိုက်	tech	S	V	ee of wabsite	wabsite
+zaythauksine	ဈေးသောက်ဆိုင်	shopping	S	C	market drink stall informal
+sineshi	ဆိုင်ရှိ	shopping	S	C	there is a shop
+sinemashi	ဆိုင်မရှိ	shopping	S	C	no shop
+zaymyar	ဈေးများ	shopping	S	C	expensive
+zaynashae	ဈေးနည်း	shopping	S	C	cheap
+zaymyartal	ဈေးများတေလ်	shopping	S	C	it is expensive
+zaynashaetal	ဈေးနည်းတေလ်	shopping	S	C	it is cheap
+welpay	ဝယ်ပေး	shopping	S	C	buy for someone
+yaungpay	ရောင်းပေး	shopping	S	C	sell for someone
+paiksanlay	ပိုက်ဆံလေး	shopping	S	C	a little money
+paiksangyi	ပိုက်ဆံကြီး	shopping	S	C	a lot of money
+akywegyi	အကြွေးကြီး	shopping	S	C	big debt
+akywelay	အကြွေးလေး	shopping	S	C	small debt
+katpay	ကတ်ပေး	shopping	S	C	pay by card
+kyappaypar	ကျပ်ပေးပါ	shopping	S	C	please pay kyats
+layhseik	လေဆိပ်	travel	S	C	airport
+layhseikthwa	လေဆိပ်သွား	travel	S	C	go to the airport
+layhseikwin	လေဆိပ်ဝင်	travel	S	C	enter the airport
+naingngankuu	နိုင်ငံကူးလက်မှတ်	travel	S	C	passport
+viza	ဗီဇာ	travel	S	C	visa loanword; visa English omitted
+khayisouneit	ခရီးဆောင်အိတ်	travel	S	C	suitcase
+myaypone	မြေပုံ	travel	S	C	map
+kanchye	ကမ်းခြေ	travel	S	C	beach
+eayeitya	ဧည့်ရိပ်သာ	travel	S	C	guesthouse
+sarthaukthwa	စားသောက်သွား	travel	S	C	go to eat
+karrwel	ကားဝယ်	travel	S	C	buy a car
+teksithwa	တက္စီသွား	travel	S	C	go by taxi
+setbeethwa	စက်ဘီးသွား	travel	S	C	go by bicycle
+yahtawin	ရထားဝင်	travel	S	C	board a train
+thinbawwin	သင်္ဘောဝင်	travel	S	C	board a ship
+layyinwin	လေယာဉ်ဝင်	travel	S	C	board a plane
+lanlyauk	လမ်းလျှောက်	travel	S	C	walk
+lanlyaukthwa	လမ်းလျှောက်သွား	travel	S	C	walk away
+pyanlarpi	ပြန်လာပြီ	travel	S	C	has come back
+khayikaungtal	ခရီးကောင်းတေလ်	travel	S	C	the trip is good
+layhseikk	လေဆိပ်	travel	S	V	doubled k of layhseik	layhseik
+vizaa	ဗီဇာ	travel	S	V	doubled a of viza	viza
+haka	ဟားခါး	place	S	C	Hakha
+banmaw	ဗန်းမော်	place	S	C	Bhamo
+kalaymyo	ကလေးမြို့	place	S	C	Kalay
+myawaddi	မြဝတီ	place	S	C	Myawaddy
+tamu	တမူး	place	S	C	Tamu
+homalin	ဟုမ္မလင်း	place	S	C	Homalin
+mindat	မင်းတပ်	place	S	C	Mindat
+katha	ကသာ	place	S	C	Katha
+pyaymyo	ပြည်မြို့	place	S	C	Pyay
+thandwe	သံတွဲ	place	S	C	Thandwe
+daweimyo	ထားဝယ်မြို့	place	S	C	Dawei city
+hpaanmyo	ဘားအံမြို့	place	S	C	Hpa-an city
+monywamyo	မုံရွာမြို့	place	S	C	Monywa city
+meiktilamyo	မိတ္ထီလာမြို့	place	S	C	Meiktila city
+taungngumyo	တောင်ငူမြို့	place	S	C	Taungoo city
+amyotha	အမျိုးသား	place	S	C	men / national
+amyothamee	အမျိုးသမီး	place	S	C	women
+hsaylipmathauk	ဆေးလိပ်မသောက်	place	S	C	no smoking
+yinyatyann	ယာဉ်ရပ်ရန်	place	S	C	parking
+htwetpauk	ထွက်ပေါက်	place	S	C	exit
+winpauk	ဝင်ပေါက်	place	S	C	entrance
+myaukmyay	မြောက်	place	S	C	north; myauk remains monkey as myauk
+taunmyay	တောင်အရပ်	place	S	C	south side; taun remains mountain
+myitgyi	မြစ်ကြီး	place	S	C	big river
+kanchyelay	ကမ်းခြေလေး	place	S	C	little beach
+phayagyi	ဘုရားကြီး	place	S	C	big pagoda
+uyingyi	ဥယျာဉ်ကြီး	place	S	C	big garden
+langyithwa	လမ်းကြီးသွား	place	S	C	go on the main road
+montine	မုန်တိုင်း	weather	S	C	storm
+myangelin	မြေငလျင်	weather	S	C	earthquake
+moeonegyi	မိုးအုံ့ကြီး	weather	S	C	very overcast
+laypyinn	လေပြင်း	weather	S	C	strong wind
+naythagyi	နေသာကြီး	weather	S	C	very sunny
+moeywagyi	မိုးရွာကြီး	weather	S	C	heavy rain
+ayeemi	အအေးမိ	weather	S	C	catch a cold
+ayee	အအေး	weather	S	C	coldness; aye remains easy
+apoo	အပူ	weather	S	C	heat
+apootal	အပူတေလ်	weather	S	C	it is hot
+ayeetal	အအေးတေလ်	weather	S	C	it is cold
+hnintgyi	နှင်းကြီး	weather	S	C	heavy dew/frost
+chanchannay	ချမ်းချမ်းနေ	weather	S	C	feeling chilly
+nwaynwaynay	နွေးနွေးနေ	weather	S	C	feeling warm
+montinegyi	မုန်တိုင်းကြီး	weather	S	C	big storm
+myangelingyi	မြေငလျင်ကြီး	weather	S	C	big earthquake
+hnitthitku	နှစ်သစ်ကူး	time	S	C	New Year
+akhunae	အခုပဲ	time	S	C	just now alt of akhupell
+khananay	ခဏနေ	time	S	C	in a moment
+khanakhana	ခဏခဏ	time	S	C	often / again and again
+naukhmalote	နောက်မှလုပ်	time	S	C	do it later
+manekphyattway	မနက်ဖြန်တွေ့	time	S	C	see you tomorrow
+maneksar	မနက်စား	time	S	C	eat in the morning
+nyasarlay	ညစာလေး	time	S	C	a little dinner
+naylelsarlote	နေ့လယ်စာလုပ်	time	S	C	have lunch
+titpatlay	တစ်ပတ်လေး	time	S	C	just a week
+hnitgyi	နှစ်ကြီး	time	S	C	many years informal
+lahthit	လသစ်	time	S	C	new month
+yakthit	ရက်သစ်	time	S	C	new day informal
+hnachay	နှာချေ	health	S	C	sneeze
+wunpyet	ဝမ်းပျက်	health	S	C	diarrhea
+khoungmu	ခေါင်းမူး	health	S	C	dizzy
+khoungmutal	ခေါင်းမူးတေလ်	health	S	C	I am dizzy
+danraa	ဒဏ်ရာ	health	S	C	wound
+danraaya	ဒဏ်ရာရ	health	S	C	get injured
+thwayhtwat	သွေးထွက်	health	S	C	bleed; thway remains blood kin
+hnakhoungsi	နှာခေါင်းစည်း	health	S	C	face mask
+kakwehsay	ကာကွယ်ဆေး	health	S	C	vaccine
+hsayyonekarr	ဆေးရုံကား	health	S	C	ambulance
+anhtwat	အန်ထွက်	health	S	C	vomit
+ayeemital	အအေးမိတေလ်	health	S	C	I caught a cold
+wunpyettal	ဝမ်းပျက်တေလ်	health	S	C	I have diarrhea
+hnachaytal	နှာချေတေလ်	health	S	C	I am sneezing
+aphyatal	ဖျားတေလ်	health	S	C	I have a fever
+hsaythaukpar	ဆေးသောက်ပါ	health	S	C	please take medicine
+hsayyonethwapar	ဆေးရုံသွားပါ	health	S	C	please go to hospital
+sayawunkhaw	ဆရာဝန်ခေါ်	health	S	C	call a doctor
+khoungnakaung	ခေါင်းနာကောင်း	health	S	C	headache easing informal
+biteknakaung	ဗိုက်နာကောင်း	health	S	C	stomachache easing informal
+kyanmashi	ကျန်းမာရေးမရှိ	health	S	C	unhealthy
+arnhekaung	အားနည်းကောင်း	health	S	C	weakness easing informal
+thekthapi	သက်သာပြီ	health	S	C	already better
+danraaee	ဒဏ်ရာ	health	S	V	ee of danraa	danraa
+yotha	ရိုးသား	emotion	S	C	honest
+leimma	လိမ္မာ	emotion	S	C	well-mannered
+lansann	လန်းဆန်း	emotion	S	C	fresh lively
+pyinn	ပျင်း	emotion	S	C	lazy
+kyosar	ကြိုးစား	emotion	S	C	hardworking
+thatti	သတ္တိ	emotion	S	C	courage
+yeeyint	ရဲရင့်	emotion	S	C	brave
+yonkye	ယုံကြည်	emotion	S	C	believe / trust
+thansaya	သံသယ	emotion	S	C	doubt
+manalo	မနာလို	emotion	S	C	jealous
+wuntoh	ဝန်တို	emotion	S	C	stingy
+seiktaung	စိတ်တို	emotion	S	C	short-tempered
+seikshay	စိတ်ရှည်	emotion	S	C	patient
+seikwin	စိတ်ဝင်	emotion	S	C	interested
+seikpyet	စိတ်ပျက်	emotion	S	C	disappointed
+seikkaungtal	စိတ်ကောင်းတေလ်	emotion	S	C	kind-hearted
+pyinntal	ပျင်းတေလ်	emotion	S	C	I am lazy
+kyosartal	ကြိုးစားတေလ်	emotion	S	C	works hard
+yothatal	ရိုးသားတေလ်	emotion	S	C	is honest
+yonkyetal	ယုံကြည်တေလ်	emotion	S	C	I trust
+seikpyettal	စိတ်ပျက်တေလ်	emotion	S	C	I am disappointed
+wunthaagyi	ဝမ်းသာကြီး	emotion	S	C	very glad
+wunnaegyi	ဝမ်းနည်းကြီး	emotion	S	C	very sad
+leimmaa	လိမ္မာ	emotion	S	V	doubled a of leimma	leimma
+behnek	ဘယ်နေ့	question	S	C	which day
+behaachin	ဘယ်အချိန်	question	S	C	what time; when English omitted
+behmyo	ဘယ်မြို့	question	S	C	which city
+behkyaung	ဘယ်ကျောင်း	question	S	C	which school
+behyone	ဘယ်ရုံး	question	S	C	which office
+behsine	ဘယ်ဆိုင်	question	S	C	which shop
+belaukle	ဘယ်လောက်လဲ	question	S	C	how much then
+belaukpay	ဘယ်လောက်ပေး	question	S	C	how much to pay
+bathulote	ဘာလုပ်	question	S	C	what are you doing
+bathusay	ဘာစား	question	S	C	what to eat
+bathuthauk	ဘာသောက်	question	S	C	what to drink
+bathupyaw	ဘာပြော	question	S	C	what to say
+nalele	နားလည်လား	question	S	C	do you understand
+hotelar	ဟုတ်လား	question	S	C	is that so
+thwalarr	သွားလား	question	S	C	are you going
+sarlarr	စားလား	question	S	C	will you eat
+eiklarr	အိပ်လား	question	S	C	are you sleeping
+mashilarr	မရှိလား	question	S	C	is it not there
+nainlarr	နိုင်လား	question	S	C	can you
+chinlarr	ချင်လား	question	S	C	do you want to
+behaachine	ဘယ်အချိန်	question	S	V	e of behaachin	behaachin
+saungnay	စောင့်နေ	chat	S	C	waiting
+thatitita	သတိထား	chat	S	C	be careful
+grusite	ဂရုစိုက်	chat	S	C	take care
+harrharr	ဟားဟား	chat	S	C	laughter; haha English omitted
+maiktal	မိုက်တေလ်	chat	S	C	cool / awesome informal
+hlatal	လှတေလ်	chat	S	C	is pretty
+chawtal	ချောတေလ်	chat	S	C	is handsome/smooth
+sontal	စုံတေလ်	chat	S	C	is complete / attractive
+ngonay	ငိုနေ	chat	S	C	is crying
+yelay	ရယ်နေ	chat	S	C	is laughing
+mawmaw	မောမော	chat	S	C	exhausted redup
+pyanlapi	ပြန်လာပြီ	chat	S	C	back already
+akhunawlote	အခုနော်လုပ်	chat	S	C	do it now okay
+okchin	အိုကေချင်	chat	S	C	want it to be okay
+mashibula	မရှိဘူးလား	chat	S	C	really not there
+hotenawlote	ဟုတ်နော်လုပ်	chat	S	C	yes do it
+theiksarnaw	သေချာစားနော်	chat	S	C	eat properly okay
+theikthwanaw	သေချာသွားနော်	chat	S	C	go carefully okay
+twemal	တွေ့မဲ	chat	S	C	will meet
+pyanmal	ပြန်မဲ	chat	S	C	will return
+eikmal	အိပ်မဲ	chat	S	C	will sleep
+sarmal	စားမဲ	chat	S	C	will eat
+thwamal	သွားမဲ	chat	S	C	will go
+lamalnaw	လာမဲနော်	chat	S	C	will come okay
+grusitee	ဂရုစိုက်	chat	S	V	ee of grusite	grusite
+thatititaa	သတိထား	chat	S	V	doubled a of thatitita	thatitita
+yaynwetchin	ရေနွေးချင်	drink	S	C	want hot water
+kawfithauk	ကော်ဖီသောက်	drink	S	C	drink coffee
+biyarkaung	ဘီယာကောင်း	drink	S	C	good beer
+nwarnothauk	နွားနို့သောက်	drink	S	C	drink milk
+ohnnothauk	အုန်းနို့သောက်	drink	S	C	drink coconut milk
+laphetyaythauk	လက်ဖက်ရည်သောက်	drink	S	C	drink tea
+yaythitthauk	ရေသန့်သောက်	drink	S	C	drink bottled water
+yaykaukthauk	ရေခဲသောက်	drink	S	C	drink iced water
+kawfigyi	ကော်ဖီကြီး	drink	S	C	big coffee
+laphetyaygyi	လက်ဖက်ရည်ကြီး	drink	S	C	big tea
+pite	ပိတ်	verb	S	C	close; pyit remains happen
+phwintpite	ဖွင့်ပိတ်	verb	S	C	open and close
+pyauk	ပျောက်	verb	S	C	lost / disappear
+pyaukthwa	ပျောက်သွား	verb	S	C	has disappeared
+kyanpay	ကြံပေး	verb	S	C	suggest a plan
+taungyuu	တောင်းယူ	verb	S	C	ask and take
+kuunyipay	ကူညီပေး	verb	S	C	help out
+thatititalote	သတိထားလုပ်	verb	S	C	do carefully
+grusitelote	ဂရုစိုက်လုပ်	verb	S	C	do with care
+chetpar	ချက်ပါ	phrase	S	C	please cook
+sarthaukpar	စားသောက်ပါ	phrase	S	C	please eat and drink
+sarthaukchin	စားသောက်ချင်	phrase	S	C	want to dine
+ngweshinpar	ငွေရှင်းပါ	phrase	S	C	please settle the bill
+ahathakaungtal	အရသာကောင်းတေလ်	phrase	S	C	it tastes good
+satpyittal	စပ်တေလ်	phrase	S	C	it is spicy
+chawpyittal	ချိုတေလ်	phrase	S	C	it is sweet
+layhseikthwapar	လေဆိပ်သွားပါ	phrase	S	C	please go to the airport
+lanlyaukpar	လမ်းလျှောက်ပါ	phrase	S	C	please walk
+pyaukthwapi	ပျောက်သွားပြီ	phrase	S	C	it is already lost
+pitepar	ပိတ်ပါ	phrase	S	C	please close
+phwintparnaw	ဖွင့်ပါနော်	phrase	S	C	please open okay
+tadarrphwintpar	တံခါးဖွင့်ပါ	phrase	S	C	please open the door
+tadarrpitepar	တံခါးပိတ်ပါ	phrase	S	C	please close the door
+eakonphwintpar	အဲယားကွန်းဖွင့်ပါ	phrase	S	C	please turn on the air-con
+phonephwintpar	ဖုန်းဖွင့်ပါ	phrase	S	C	please turn on the phone
+phonepitepar	ဖုန်းပိတ်ပါ	phrase	S	C	please turn off the phone
+wifiphwintpar	ဝိုင်ဖိုင်ဖွင့်ပါ	phrase	S	C	please turn on wifi
+saamayphyaepar	စာမေးပွဲဖြေပါ	phrase	S	C	please sit the exam
+thinchaphat	သင်္ချာဖတ်	phrase	S	C	read math
+ingaleikpyaw	အင်္ဂလိပ်ပြော	phrase	S	C	speak English
+sakyaytitethwa	စာကြည့်တိုက်သွား	phrase	S	C	go to the library
+kyaungkhannwin	ကျောင်းခန်းဝင်	phrase	S	C	enter the classroom
+yonewinpar	ရုံးဝင်ပါ	phrase	S	C	please enter the office
+yonehtwatpar	ရုံးထွက်ပါ	phrase	S	C	please leave the office
+grusitepar	ဂရုစိုက်ပါ	phrase	S	C	please take care
+thatititapar	သတိထားပါ	phrase	S	C	please be careful
+hnitthitkumangalar	နှစ်သစ်ကူးမင်္ဂလာ	phrase	S	C	happy new year
+behaachinlarr	ဘယ်အချိန်လဲ	phrase	S	C	what time is it
+bathulotelarr	ဘာလုပ်လဲ	phrase	S	C	what are you doing then
+nalelehote	နားလည်လားဟုတ်	phrase	S	C	you understand right
+thwayinmalote	သွားရင်မလုပ်	phrase	S	C	if you go don't do it
+loteyinlote	လုပ်ရင်လုပ်	phrase	S	C	if you do then do it
+hoteyinlote	ဟုတ်ရင်လုပ်	phrase	S	C	if yes then do it
+mashiyinthwa	မရှိရင်သွား	phrase	S	C	if not there then go
+sarkhaypi	စားခဲ့ပြီ	phrase	S	C	already ate
+thwakhaypi	သွားခဲ့ပြီ	phrase	S	C	already went
+lotekhaypi	လုပ်ခဲ့ပြီ	phrase	S	C	already did
+pyawkhaypi	ပြောခဲ့ပြီ	phrase	S	C	already said
+sarloeyatalnaw	စားလို့ရတေလ်နော်	phrase	S	C	can eat okay
+thwaloeyatalnaw	သွားလို့ရတေလ်နော်	phrase	S	C	can go okay
+chetnaytal	ချက်နေတေလ်	phrase	S	C	is cooking
+pyauknaytal	ပျောက်နေတေလ်	phrase	S	C	is missing
+lanlyauknaytal	လမ်းလျှောက်နေတေလ်	phrase	S	C	is walking
+saungnaytal	စောင့်နေတေလ်	phrase	S	C	is waiting
+kyosarnaytal	ကြိုးစားနေတေလ်	phrase	S	C	is working hard
+yonkyenaytal	ယုံကြည်နေတေလ်	phrase	S	C	is trusting
+seikpyetnaytal	စိတ်ပျက်နေတေလ်	phrase	S	C	is disappointed
+wunpyetpar	ဝမ်းပျက်ပါ	phrase	S	C	have diarrhea polite
+khoungmupar	ခေါင်းမူးပါ	phrase	S	C	I am dizzy polite
+ayeemipar	အအေးမိပါ	phrase	S	C	I caught a cold polite
+kakwehsaythauk	ကာကွယ်ဆေးသောက်	phrase	S	C	take a vaccine
+hnakhoungsiwut	နှာခေါင်းစည်းဝတ်	phrase	S	C	wear a mask
+italipyithwa	အီတလီပြည်သွား	travel	S	C	go to Italy
+sapainthwa	စပိန်သွား	travel	S	C	go to Spain
+byitainthwa	ဗြိတိန်သွား	travel	S	C	go to Britain
+afrikathwa	အာဖရိကသွား	travel	S	C	go to Africa
+uropathwa	ဥရောပသွား	travel	S	C	go to Europe
+ahshathwa	အာရှသွား	travel	S	C	go to Asia

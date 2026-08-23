@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mn_000001",
+  "myanglish": "",
+  "references": [
+    {
+      "burmese": "",
+      "is_primary": true,
+      "confidence": "high",
+      "notes": ""
+    }
+  ],
+  "alternate_myanglish": [],
+  "context": "",
+  "annotator_id": "ann_01",
+  "speaker_id": "spk_01",
+  "source": "speaker_session",
+  "origin": "human",
+  "collection_id": "",
+  "is_code_switched": false,
+  "is_multiword": false,
+  "is_oov": null,
+  "is_ambiguous": false,
+  "is_name": false,
+  "is_uncertain": false,
+  "script_class": "natural_myanglish",
+  "confidence": "high",
+  "notes": "Template only. Do not treat this file as an example.",
+  "split_group": "",
+  "lemma_id": "",
+  "license": "",
+  "created_at": ""
+}

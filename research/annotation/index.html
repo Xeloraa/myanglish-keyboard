@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyanglishNorm annotation (researcher only)</title>
+  <link rel="stylesheet" href="../collection/static/styles.css">
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>Gold annotation overlays</h1>
+      <p>Researcher-only. Local files only. The production engine is not loaded. Raw submissions stay immutable; this page writes a downloadable overlay.</p>
+      <p class="muted">No human data is present until you open a local JSONL. This is not a completed study.</p>
+      <label>Mode
+        <select id="mode">
+          <option value="primary">Primary annotation</option>
+          <option value="secondary">Second annotation (blind)</option>
+          <option value="adjudicate">Adjudication</option>
+        </select>
+      </label>
+      <label>Raw collection JSONL <input type="file" id="raw" accept=".jsonl"></label>
+      <label class="hidden" id="pri-wrap">Primary overlay JSONL <input type="file" id="primary" accept=".jsonl"></label>
+      <label class="hidden" id="sec-wrap">Secondary overlay JSONL <input type="file" id="secondary" accept=".jsonl"></label>
+      <label>Annotator / adjudicator id <input id="ann" value="ann_01" autocomplete="off"></label>
+      <div id="item"></div>
+      <button type="button" id="save">Download overlay JSONL</button>
+    </section>
+  </main>
+  <script src="annotator.js"></script>
+</body>
+</html>

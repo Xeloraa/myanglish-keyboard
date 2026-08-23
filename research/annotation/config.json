@@ -1,0 +1,8 @@
+{
+  "double_annotation_rate": 0.1,
+  "sampling_seed": 13,
+  "oversample_ambiguous": true,
+  "oversample_oov": true,
+  "oversample_short": true,
+  "notes": "Second annotators must not see primary labels."
+}

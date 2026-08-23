@@ -7,5 +7,13 @@ kotlin {
 }
 
 // Pure Kotlin engine module — no Android dependencies.
-// Day 1: structure only. Normalizer, SyllableSplitter, DictionaryTrie,
-// Ranker, and MyanmarSyllableAssembler will live here.
+// Phase 3: data-driven mappings, bounded segmentation, curated vocabulary.
+
+dependencies {
+    // Official Kotlin test API (same Kotlin version as the project). Test-only.
+    testImplementation(kotlin("test"))
+}
+
+tasks.test {
+    useJUnitPlatform()
+}

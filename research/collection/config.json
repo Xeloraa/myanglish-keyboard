@@ -1,0 +1,21 @@
+{
+  "mode": "development",
+  "minimum_participant_age": 18,
+  "double_annotation_rate": 0.1,
+  "session_task_counts": {
+    "prompted_natural_typing": 8,
+    "free_natural_input": 4
+  },
+  "collection_batch": "b_unconfigured",
+  "approximate_duration": "10-20 minutes",
+  "researcher_name": "[RESEARCHER NAME]",
+  "researcher_email": "[RESEARCH EMAIL]",
+  "institution": "[INSTITUTION / INDEPENDENT RESEARCHER]",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "researcher_token": "",
+  "allow_ingest_from_development": false,
+  "ethics_launch_approved": false,
+  "institutional_review_status": "not_determined",
+  "legal_review_status": "not_determined"
+}

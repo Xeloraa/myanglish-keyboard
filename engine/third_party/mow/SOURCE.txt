@@ -1,0 +1,12 @@
+Myanmar Open Wordnet (MOW) 0.1.3
+Downloaded: 2026-08-23
+Upstream: https://github.com/myanmaropenwordnet/mow
+File: mow-0.1.3-mya_20171005165336.tab
+License: Creative Commons Attribution 4.0 International
+License file: License.md
+Upstream README: README.md
+
+This directory vendors the upstream release for attribution and rebuilds.
+Do not edit the .tab file. Derived keyboard rows are generated into
+engine/src/main/kotlin/com/myanglish/keyboard/engine/data/mow/
+via engine/scripts/generate_mow.py

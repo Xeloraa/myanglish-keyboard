@@ -1,0 +1,14 @@
+{
+  "experiment_id": "syn_vs_nat_placeholder",
+  "source_dataset": "[NOT YET AVAILABLE]",
+  "romanization_method": "unspecified",
+  "train_origin": "synthetic",
+  "test_origin": "human",
+  "split": "unseen_word",
+  "group_by": "participant",
+  "model": "myanglish_engine",
+  "random_seed": 13,
+  "metrics": ["exact_match_at_1", "cer", "oov_rate", "ranking_failure_rate"],
+  "output_hash": "[NOT YET AVAILABLE]",
+  "notes": "Do not run as an official result until frozen human test exists."
+}

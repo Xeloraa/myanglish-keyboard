@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.myanglishnorm/schema/example.schema.json",
+  "title": "MyanglishNorm example",
+  "description": "One typed Myanglish input with one or more valid Burmese Unicode references. Schema version 1.0.0. Do not store personal identifying information.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "myanglish",
+    "references",
+    "origin",
+    "source",
+    "annotator_id",
+    "confidence"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable example id. Use opaque tokens such as mn_000001. Never embed names, phone numbers, or account handles."
+    },
+    "myanglish": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The Latin-script input as collected. Preserve the speaker's spacing. Do not rewrite into a formal romanization."
+    },
+    "burmese": {
+      "description": "Optional convenience alias for a single primary reference. Validators expand this into references[]. Prefer references[].",
+      "type": "string"
+    },
+    "references": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["burmese"],
+        "properties": {
+          "burmese": {
+            "type": "string",
+            "minLength": 1,
+            "description": "One valid Burmese Unicode normalization of myanglish."
+          },
+          "is_primary": {
+            "type": "boolean",
+            "default": false
+          },
+          "confidence": {
+            "$ref": "#/$defs/confidence"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "alternate_myanglish": {
+      "type": "array",
+      "description": "Other attested Latin spellings of the same intended Burmese target. Each alternate should also exist as its own example row when used for splits.",
+      "items": { "type": "string" }
+    },
+    "context": {
+      "type": "string",
+      "description": "Optional surrounding text, redacted of PII. Empty string if collected in isolation."
+    },
+    "annotator_id": {
+      "type": "string",
+      "description": "Pseudonymous annotator token such as ann_01. Never a legal name or email."
+    },
+    "speaker_id": {
+      "type": "string",
+      "description": "Optional pseudonymous speaker token. Never a legal name. Leave empty if unused."
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Fine-grained provenance label, e.g. speaker_session, keyboard_log_consented, project_authored_fixture. Not a substitute for origin."
+    },
+    "origin": {
+      "$ref": "#/$defs/origin",
+      "description": "Coarse data class. Never mix origins in one file."
+    },
+    "collection_id": {
+      "type": "string",
+      "description": "Optional batch or session group used to block leakage across splits."
+    },
+    "is_code_switched": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_multiword": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_oov": {
+      "type": ["boolean", "null"],
+      "description": "Optional a-priori OOV flag relative to a frozen lexicon snapshot. Prefer computing OOV at evaluation time."
+    },
+    "is_ambiguous": {
+      "type": "boolean",
+      "default": false,
+      "description": "True when more than one Burmese reading is acceptable."
+    },
+    "is_name": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_uncertain": {
+      "type": "boolean",
+      "default": false
+    },
+    "script_class": {
+      "$ref": "#/$defs/script_class"
+    },
+    "confidence": {
+      "$ref": "#/$defs/confidence"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "split_group": {
+      "type": "string",
+      "description": "Optional pre-assigned leakage group (lemma, speaker, or collection)."
+    },
+    "lemma_id": {
+      "type": "string",
+      "description": "Opaque id for the intended Burmese word/phrase group. Used by seen/unseen-word splits."
+    },
+    "license": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "description": "ISO-8601 date or datetime. Do not include timezone-identifying home addresses or similar."
+    },
+    "participant_id": {
+      "type": "string",
+      "description": "Optional pseudonymous participant token. Preferred over embedding identity in speaker_id."
+    },
+    "session_id": {
+      "type": "string",
+      "description": "Optional collection session token for leakage blocking."
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "task_type": {
+      "type": "string",
+      "enum": ["", "prompted_natural_typing", "free_natural_input"]
+    },
+    "annotation_status": {
+      "type": "string",
+      "enum": [
+        "",
+        "unannotated",
+        "confirmed",
+        "probable",
+        "ambiguous",
+        "unresolved",
+        "rejected"
+      ]
+    },
+    "consent": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "research_use": { "type": "boolean" },
+        "public_release": { "type": "boolean" },
+        "publication_examples": { "type": "boolean" }
+      }
+    },
+    "research_use_allowed": { "type": ["boolean", "null"] },
+    "public_release_allowed": { "type": ["boolean", "null"] },
+    "publication_example_allowed": { "type": ["boolean", "null"] },
+    "pipeline_status": { "type": "string" },
+    "phenomena": { "type": "array", "items": { "type": "string" } },
+    "ambiguity_class": { "type": "string" }
+  },
+  "$defs": {
+    "origin": {
+      "type": "string",
+      "enum": ["human", "synthetic", "external", "generated", "test_only"]
+    },
+    "script_class": {
+      "type": "string",
+      "enum": [
+        "natural_myanglish",
+        "formal_romanization",
+        "pure_english",
+        "burmese_unicode",
+        "mixed"
+      ]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low", "uncertain"]
+    }
+  }
+}

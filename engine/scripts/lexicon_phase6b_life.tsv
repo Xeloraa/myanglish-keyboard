@@ -1,0 +1,210 @@
+# Project-authored Phase 6B development rows. Not an imported dictionary.
+dokta	ဒေါက်တာ	job	S	C	doctor loanword; doctor English omitted
+injinia	အင်ဂျင်နီယာ	job	S	C	engineer loanword
+shaing	ရှေ့နေ	job	S	C	lawyer
+yee	ရဲ	job	S	C	police; ray omitted (English)
+yeegyi	ရဲကြီး	job	S	C	police officer senior
+sittha	စစ်သား	job	S	C	soldier
+laythama	လယ်သမား	job	S	C	farmer
+sarpho	စားဖို	job	S	C	kitchen
+darainba	ဒရိုင်ဘာ	job	S	C	driver loanword; driver English omitted
+thatin	သတင်း	job	S	C	news
+thatinhtauk	သတင်းထောက်	job	S	C	reporter
+zaythi	ဈေးသည်	job	S	C	market seller
+montthi	မုန့်သည်	job	S	C	snack seller
+karrthama	ကားသမား	job	S	C	car driver informal
+layyinhmu	လေယာဉ်မှူး	job	S	C	pilot
+thinbawtha	သင်္ဘောသား	job	S	C	sailor
+koonthi	ကုန်သည်	job	S	C	merchant
+saayayesayar	စာရေးဆရာ	job	S	C	writer
+gitathama	ဂီတသမား	job	S	C	musician
+kasarthama	ကစားသမား	job	S	C	athlete
+alotethama	အလုပ်သမား	job	S	C	worker
+yonehmu	ရုံးမှူး	job	S	C	office head
+hsaythi	ဆေးသည်	job	S	C	medicine seller
+yeelay	ရဲလေး	job	S	C	junior police
+sitthalay	စစ်သားလေး	job	S	C	young soldier
+doktaa	ဒေါက်တာ	job	S	V	doubled a of dokta	dokta
+bhan	ဘဏ်	finance	S	C	bank; bank English omitted
+bhanhtae	ဘဏ်ထဲ	finance	S	C	in the bank
+bhanwin	ဘဏ်ဝင်	finance	S	C	enter the bank
+bhanhtwat	ဘဏ်ထွက်	finance	S	C	leave the bank
+ngwetin	ငွေသွင်း	finance	S	C	deposit
+ngwehtote	ငွေထုတ်	finance	S	C	withdraw
+ngwechi	ငွေချေး	finance	S	C	lend money
+ngweseik	ငွေစု	finance	S	C	save money
+pamana	ပမာဏ	finance	S	C	amount
+ashone	အရှုံး	finance	S	C	loss
+amyatt	အမြတ်	finance	S	C	profit
+kywe	ချေး	finance	S	C	lend
+kywengwe	ချေးငွေ	finance	S	C	loan
+ngwetuu	ငွေတောင်း	finance	S	C	ask for money
+bhanlay	ဘဏ်လေး	finance	S	C	small bank
+bhangyi	ဘဏ်ကြီး	finance	S	C	big bank
+bhann	ဘဏ်	finance	S	V	doubled n of bhan	bhan
+vaiba	ဗိုက်ဘာ	social	S	C	Viber loanword
+teligram	တေလ်လီဂရမ်	social	S	C	Telegram loanword
+mesinja	မက်ဆင်ဂျာ	social	S	C	Messenger loanword
+sapyaw	စာပြော	social	S	C	chat by text
+sapazo	စာပို့	social	S	C	send a text
+sakyay	စာကြည့်	social	S	C	read a text
+oupswe	အုပ်စု	social	S	C	group; group English omitted
+grup	အုပ်စု	social	S	V	chat spelling of oupswe	oupswe
+shea	ရှယ်	social	S	C	share loanword
+laik	လိုက်ခ်	social	S	C	like loanword; like English omitted
+kawman	ကော်မန့်	social	S	C	comment loanword
+folo	ဖော်လို	social	S	C	follow loanword
+blawk	ဘလော့	social	S	C	block loanword; blot omitted
+athonepyu	အသုံးပြု	social	S	C	to use
+athonepyuthu	အသုံးပြုသူ	social	S	C	user
+oupswegyi	အုပ်စုကြီး	social	S	C	big group
+sapyawnaw	စာပြောနော်	social	S	C	text okay
+vaibaa	ဗိုက်ဘာ	social	S	V	doubled a of vaiba	vaiba
+geim	ဂိမ်း	game	S	C	game; game English omitted
+geimkasar	ဂိမ်းကစား	game	S	C	play a game
+fonegeim	ဖုန်းဂိမ်း	game	S	C	phone game
+computergeim	ကွန်ပျူတာဂိမ်း	game	S	C	computer game
+geimgyi	ဂိမ်းကြီး	game	S	C	big game
+geimkaung	ဂိမ်းကောင်း	game	S	C	good game
+geimsote	ဂိမ်းဆိုး	game	S	C	bad game
+geime	ဂိမ်း	game	S	V	final e of geim	geim
+baullone	ဘောလုံး	sport	S	C	football
+baullonekasar	ဘောလုံးကစား	sport	S	C	play football
+tinnis	တင်းနစ်	sport	S	C	tennis; tennis English omitted
+gauk	ဂေါက်	sport	S	C	golf
+yaykuu	ရေကူး	sport	S	C	swim
+letwhay	လက်ဝှေ့	sport	S	C	boxing
+chinlone	ခြင်းလုံး	sport	S	C	chinlone
+setbeesii	စက်ဘီးစီး	sport	S	C	ride a bicycle
+kyattaung	ကြက်တောင်	sport	S	C	badminton
+kyattaungkasar	ကြက်တောင်ကစား	sport	S	C	play badminton
+baullonegyi	ဘောလုံးကြီး	sport	S	C	big football
+yaykuukaung	ရေကူးကောင်း	sport	S	C	good at swimming
+baullonee	ဘောလုံး	sport	S	V	doubled e of baullone	baullone
+gita	ဂီတ	music	S	C	music
+thachinn	သီချင်း	music	S	C	song
+thachinnso	သီချင်းဆို	music	S	C	sing a song
+soh	ဆို	music	S	C	sing
+bong	ဗုံ	music	S	C	drum; bone omitted (English)
+hsaing	ဆိုင်း	music	S	C	hsaing
+hsaingwaing	ဆိုင်းဝိုင်း	music	S	C	hsaing waing
+yediya	ရေဒီယို	music	S	C	radio; radio English omitted
+sapika	စပီကာ	music	S	C	speaker loanword
+narkyat	နားကြပ်	music	S	C	headphones
+thachinnkaung	သီချင်းကောင်း	music	S	C	good song
+thachinnsote	သီချင်းဆိုး	music	S	C	bad song
+gitakaung	ဂီတကောင်း	music	S	C	good music
+thachin	သီချင်း	music	S	V	dropped n of thachinn	thachinn
+yokehsin	ရုပ်ရှင်	hobby	S	C	movie
+yokehsinkyi	ရုပ်ရှင်ကြည့်	hobby	S	C	watch a movie
+yokehsinyone	ရုပ်ရှင်ရုံ	hobby	S	C	cinema
+tivi	တီဗီ	hobby	S	C	TV loanword
+tivikyi	တီဗီကြည့်	hobby	S	C	watch TV
+pankyi	ပန်းချီ	hobby	S	C	painting
+datponerite	ဓာတ်ပုံရိုက်	hobby	S	C	take a photo
+seikkyite	စိတ်ကြိုက်	hobby	S	C	favorite
+ahlatchite	အားလပ်ချိန်	hobby	S	C	free time
+ahlatt	အားလပ်	hobby	S	C	free idle
+tivii	တီဗီ	hobby	S	V	doubled i of tivi	tivi
+yokehsinn	ရုပ်ရှင်	hobby	S	V	doubled n of yokehsin	yokehsin
+thingyan	သင်္ကြန်	culture	S	C	Thingyan
+thadingyut	သီတင်းကျွတ်	culture	S	C	Thadingyut
+waso	ဝါဆို	culture	S	C	Waso
+tazaungdaing	တန်ဆောင်တိုင်	culture	S	C	Tazaungdaing
+thanatkhah	သနပ်ခါး	culture	S	C	thanaka
+inle	အင်းလေး	culture	S	C	Inle
+ngapali	ငပလီ	culture	S	C	Ngapali
+chaungtha	ချောင်းသာ	culture	S	C	Chaung Tha
+pyinmana	ပျဉ်းမနား	culture	S	C	Pyinmana
+pyinoolwin	ပြင်ဦးလွင်	culture	S	C	Pyin Oo Lwin
+taungngu	တောင်ငူ	culture	S	C	Taungoo
+kalaw	ကလော	culture	S	C	Kalaw
+htaway	ထားဝယ်	culture	S	C	Dawei
+kawthaung	ကော့သောင်း	culture	S	C	Kawthaung
+myitkyina	မြစ်ကြီးနား	culture	S	C	Myitkyina
+hpaan	ဘားအံ	culture	S	C	Hpa-an
+loikaw	လွိုင်ကော်	culture	S	C	Loikaw
+kengtung	ကျိုင်းတုံ	culture	S	C	Kengtung
+monywa	မုံရွာ	culture	S	C	Monywa
+meiktila	မိတ္ထီလာ	culture	S	C	Meiktila
+pakokku	ပခုက္ကူ	culture	S	C	Pakokku
+shwebo	ရွှေဘို	culture	S	C	Shwebo
+thatone	သထုံ	culture	S	C	Thaton
+shwedagon	ရွှေတိဂုံ	culture	S	C	Shwedagon
+mahamuni	မဟာမုနိ	culture	S	C	Mahamuni
+thingyann	သင်္ကြန်	culture	S	V	doubled n of thingyan	thingyan
+inlee	အင်းလေး	culture	S	V	doubled e of inle	inle
+thingyanpwe	သင်္ကြန်ပွဲ	culture	S	C	Thingyan festival
+thadingyutpwe	သီတင်းကျွတ်ပွဲ	culture	S	C	Thadingyut festival
+yokehsinkaung	ရုပ်ရှင်ကောင်း	hobby	S	C	good movie
+yokehsinsote	ရုပ်ရှင်ဆိုး	hobby	S	C	bad movie
+tivikaung	တီဗီကောင်း	hobby	S	C	good TV
+bhanthwa	ဘဏ်သွား	finance	S	C	go to the bank
+sitthakaung	စစ်သားကောင်း	job	S	C	good soldier
+yeekaung	ရဲကောင်း	job	S	C	good police
+laythamakaung	လယ်သမားကောင်း	job	S	C	good farmer
+alotethamakaung	အလုပ်သမားကောင်း	job	S	C	good worker
+bhangyiwin	ဘဏ်ကြီးဝင်	finance	S	C	enter a big bank
+oupswewin	အုပ်စုဝင်	social	S	C	join a group
+laikpay	လိုက်ခ်ပေး	social	S	C	give a like
+sheapazo	ရှယ်ပို့	social	S	C	share send
+geimnain	ဂိမ်းနိုင်	game	S	C	win a game
+geimpyet	ဂိမ်းပျက်	game	S	C	game crashed
+chinlonekasar	ခြင်းလုံးကစား	sport	S	C	play chinlone
+letwhaykasar	လက်ဝှေ့ကစား	sport	S	C	box
+gaukkaung	ဂေါက်ကောင်း	sport	S	C	good at golf
+yediyanar	ရေဒီယိုနားထောင်	music	S	C	listen to radio
+narkyatwut	နားကြပ်ဝတ်	music	S	C	wear headphones
+pankyiyaye	ပန်းချီရေး	hobby	S	C	draw a painting
+ahlattnay	အားလပ်နေ	hobby	S	C	be free
+thingyanpwesar	သင်္ကြန်ပွဲစား	culture	S	C	Thingyan feast
+thunapyu	သူနာပြု	job	S	C	nurse
+sarphohmu	စားဖိုမှူး	job	S	C	chef
+sapyinhto	စားပွဲထိုး	job	S	C	waiter
+ngwekhine	ငွေကိုင်	job	S	C	cashier
+manneja	မန်နေဂျာ	job	S	C	manager loanword; manager omitted
+sineshin	ဆိုင်ရှင်	job	S	C	shop owner
+letthama	လက်သမား	job	S	C	carpenter
+sonpinhnat	ဆံပင်ညှပ်	job	S	C	haircut / barber
+datponesayar	ဓာတ်ပုံဆရာ	job	S	C	photographer
+ainkjihto	အင်္ကျီထိုး	job	S	C	tailor sew
+ngarrthama	ငါးသမား	job	S	C	fisher
+karrpyin	ကားပြင်	job	S	C	car repair
+hsaywun	ဆေးဝန်	job	S	C	medical staff informal
+thunapyuu	သူနာပြု	job	S	V	doubled u of thunapyu	thunapyu
+mannejaa	မန်နေဂျာ	job	S	V	doubled a of manneja	manneja
+pheitbuk	ဖေ့စ်ဘုတ်	social	S	C	Facebook loanword; facebook omitted
+inthataam	အင်စတာဂရမ်	social	S	C	Instagram loanword; instagram omitted
+tiktawk	တစ်တော့	social	S	C	TikTok loanword; tiktok omitted
+watsap	ဝပ်ဆက်	social	S	C	WhatsApp loanword; whatsapp omitted
+zumm	ဇုမ်း	social	S	C	Zoom loanword; zoom omitted
+pheitbukkyi	ဖေ့စ်ဘုတ်ကြည့်	social	S	C	look at Facebook
+watsapkhaw	ဝပ်ဆက်ခေါ်	social	S	C	WhatsApp call
+pheitbukk	ဖေ့စ်ဘုတ်	social	S	V	doubled k of pheitbuk	pheitbuk
+thingyannay	သင်္ကြန်နေ့	culture	S	C	Thingyan day
+thadingyutnay	သီတင်းကျွတ်နေ့	culture	S	C	Thadingyut day
+hnitthitkupwe	နှစ်သစ်ကူးပွဲ	culture	S	C	New Year festival
+thanatkhaahte	သနပ်ခါးထိ	culture	S	C	apply thanaka
+inlepwe	အင်းလေးပွဲ	culture	S	C	Inle festival
+shwedagonthwa	ရွှေတိဂုံသွား	culture	S	C	go to Shwedagon
+mahamunithwa	မဟာမုနိသွား	culture	S	C	go to Mahamuni
+pyinoolwinthwa	ပြင်ဦးလွင်သွား	culture	S	C	go to Pyin Oo Lwin
+chaungthathwa	ချောင်းသာသွား	culture	S	C	go to Chaung Tha
+geimkasarchin	ဂိမ်းကစားချင်	game	S	C	want to play a game
+geimkasarpar	ဂိမ်းကစားပါ	game	S	C	please play a game
+fonegeimchin	ဖုန်းဂိမ်းချင်	game	S	C	want a phone game
+baullonethwa	ဘောလုံးသွား	sport	S	C	go to football
+yaykuuthwa	ရေကူးသွား	sport	S	C	go swimming
+chinlonethwa	ခြင်းလုံးသွား	sport	S	C	go to chinlone
+thachinnsonay	သီချင်းဆိုနေ	music	S	C	is singing
+yokehsinthwa	ရုပ်ရှင်သွား	hobby	S	C	go to a movie
+tivikyinay	တီဗီကြည့်နေ	hobby	S	C	is watching TV
+bhanthwapar	ဘဏ်သွားပါ	finance	S	C	please go to the bank
+ngwetinchin	ငွေသွင်းချင်	finance	S	C	want to deposit
+ngwehtotechin	ငွေထုတ်ချင်	finance	S	C	want to withdraw
+amyattshi	အမြတ်ရှိ	finance	S	C	there is profit
+ashoneshi	အရှုံးရှိ	finance	S	C	there is a loss
+doktathwa	ဒေါက်တာသွား	job	S	C	go to the doctor
+yeethwa	ရဲသွား	job	S	C	go to the police
+sitthathwa	စစ်သားသွား	job	S	C	the soldier goes
+laythamathwa	လယ်သမားသွား	job	S	C	the farmer goes

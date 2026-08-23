@@ -55,3 +55,23 @@ replay_pid*.log
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Python
+**/__pycache__/
+**/*.pyc
+
+# Research tooling
+research/**/__pycache__/
+research/**/*.pyc
+research/output/**
+!research/output/README.md
+research/collection/var/**
+!research/collection/var/README.md
+research/collection/config.local.json
+research/data/human/raw/**/*.jsonl
+research/data/human/annotated/**/*.jsonl
+research/data/human/adjudicated/**/*.jsonl
+research/data/human/release/**/*.jsonl
+research/data/human/gold/**/*.jsonl
+research/data/human/frozen/**/*.jsonl
+!research/data/human/frozen/**/README.md

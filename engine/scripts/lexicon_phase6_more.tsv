@@ -1,0 +1,275 @@
+# More Phase 6 project-authored rows.
+seik	စိတ်	noun	S	C	mind
+seikso	စိတ်ဆိုး	emotion	S	C	angry
+seikkaung	စိတ်ကောင်း	emotion	S	C	kind
+seikta	စိတ်တို	emotion	S	C	short-tempered
+seikshin	စိတ်ရှည်	emotion	S	C	patient
+wunthaa	ဝမ်းသာ	emotion	S	C	glad
+wunthaatal	ဝမ်းသာတယ်	phrase	S	C	I am glad
+wunnae	ဝမ်းနည်း	emotion	S	C	sad
+wunnaepar	ဝမ်းနည်းပါ	phrase	S	C	I am sorry
+chit	ချစ်	emotion	S	C	love
+chitpar	ချစ်တယ်	phrase	S	C	love you spoken
+maung	မုန်း	emotion	S	C	hate
+kyauk	ကြောက်	emotion	S	C	fear
+kyauktal	ကြောက်တယ်	phrase	S	C	I am scared
+akyin	အကျင့်	noun	S	C	habit
+khwe	ခွေး	noun	S	C	dog
+kyong	ကြောင်	noun	S	C	cat; kyaung remains school
+nwar	နွား	noun	S	C	cow
+myin	မြင်း	noun	S	C	horse
+hnget	ငှက်	noun	S	C	bird
+weat	ဝက်	noun	S	C	pig; wet omitted (English)
+kywat	ကြွက်	noun	S	C	mouse
+sike	ဆိတ်	noun	S	C	goat
+bedar	ဘဲ	noun	S	C	duck; bay omitted (English)
+ngwe	ငွေ	shopping	S	C	money silver
+shwe	ရွှေ	shopping	S	C	gold
+lett	လက်	noun	S	C	hand; let omitted (English)
+chye	ခြေ	noun	S	C	foot
+myetsi	မျက်စိ	noun	S	C	eye
+nar	နား	noun	S	C	ear
+hna	နှာ	noun	S	C	nose
+parsat	ပါးစပ်	noun	S	C	mouth
+khoung	ခေါင်း	noun	S	C	head
+achin	အချိန်	time	S	C	time clock
+mii	မီး	noun	S	C	fire
+myay	မြေ	noun	S	C	earth ground
+taun	တောင်	place	S	C	mountain; taung remains request
+chaung	ချောင်း	place	S	C	stream
+thit	သစ်	noun	S	C	wood
+thitpin	သစ်ပင်	noun	S	C	tree
+laymyay	လယ်မြေ	noun	S	C	farmland
+einshin	အိမ်ရှင်	noun	S	C	host householder
+akhan	အခန်း	noun	S	C	room
+takaa	တံခါး	noun	S	C	door
+pyatinpauk	ပြတင်းပေါက်	noun	S	C	window
+sarbine	စားပွဲ	noun	S	C	table
+htainkhin	ထိုင်ခုံ	noun	S	C	chair
+kutin	ကုတင်	noun	S	C	bed
+ainkji	အင်္ကျီ	noun	S	C	shirt
+longyi	လုံချည်	noun	S	C	longyi
+phanat	ဖိနပ်	noun	S	C	shoe
+ohn	အုန်း	food	S	C	coconut
+hin	ဟင်း	food	S	C	curry dish
+ngapi	ငါးပိ	food	S	C	fish paste
+mohinga	မုန့်ဟင်းခါး	food	S	C	mohinga
+mont	မုန့်	food	S	C	snack
+thoke	သုပ်	food	S	C	salad
+laphetthoke	လက်ဖက်သုပ်	food	S	C	tea-leaf salad
+ohnno	အုန်းနို့	drink	S	C	coconut milk
+nwarno	နွားနို့	drink	S	C	cow milk
+laphetyay	လက်ဖက်ရည်	drink	S	C	tea
+kawfi	ကော်ဖီ	drink	S	C	coffee loanword
+biyar	ဘီယာ	drink	S	C	beer loanword
+yayaye	ရေအေး	drink	S	C	cold water
+yaynway	ရေနွေး	drink	S	C	hot water
+yaythit	ရေသန့်	drink	S	C	clean water
+thayet	သရက်	food	S	C	mango
+hngetpyaw	ငှက်ပျော	food	S	C	banana
+panthi	ပန်းသီး	food	S	C	apple
+ohnthi	အုန်းသီး	food	S	C	coconut fruit
+ahluh	အာလူး	food	S	C	potato
+kyatthun	ကြက်သွန်	food	S	C	onion
+khayan	ခရမ်း	food	S	C	eggplant
+thakhwa	သခွား	food	S	C	cucumber
+pelay	ပဲ	food	S	C	beans
+hsah	ဆား	food	S	C	salt; sarr remains eat variant
+siyay	ဆီ	food	S	C	oil
+hsahsi	ဆီ	food	S	C	oil alt
+kyap	ကျပ်	shopping	S	C	kyat currency; kyat remains chicken
+zaynhoon	ဈေးနှုန်း	shopping	S	C	price
+zaypau	ဈေးပေါ	shopping	S	C	cheap
+zaygyi	ဈေးကြီး	shopping	S	C	expensive
+akywe	အကြွေး	shopping	S	C	credit debt
+ngwepay	ငွေပေး	shopping	S	C	pay money
+ngwesar	ငွေသား	shopping	S	C	cash
+kat	ကတ်	shopping	S	C	card
+sine	ဆိုင်	shopping	S	C	shop
+painshin	ပိုင်ရှင်	work	S	C	owner
+lasar	လစာ	work	S	C	salary
+yone	ရုံး	work	S	C	office
+wunhtan	ဝန်ထမ်း	work	S	C	staff
+asiway	အစည်းအဝေး	work	S	C	meeting
+alotechite	အလုပ်ချိန်	work	S	C	work hours
+alotesha	အလုပ်ရှာ	work	S	C	job hunt
+alotethwa	အလုပ်သွား	work	S	C	go to work
+saa	စာ	school	S	C	letter text; sar remains eat
+saakyan	စာကြောင်း	school	S	C	sentence
+saamaypwe	စာမေးပွဲ	school	S	C	exam
+saaphat	စာဖတ်	school	S	C	read a text
+saayaye	စာရေး	school	S	C	write a text
+tann	တန်း	school	S	C	grade class
+kyaungtha	ကျောင်းသား	school	S	C	male student
+kyaungthu	ကျောင်းသူ	school	S	C	female student
+sayagyi	ဆရာကြီး	school	S	C	head teacher
+pyinnya	ပညာ	school	S	C	knowledge
+pyinnyayay	ပညာရေး	school	S	C	education
+khetan	ခဲတံ	school	S	C	pencil
+khephyet	ခဲဖျက်	school	S	C	eraser
+baupin	ဘောပင်	school	S	C	pen
+mhatsuu	မှတ်စု	school	S	C	notes
+einsaa	အိမ်စာ	school	S	C	homework
+computer	ကွန်ပျူတာ	tech	S	C	intentional loanword computer
+internet	အင်တာနက်	tech	S	C	intentional loanword internet
+online	အွန်လိုင်း	tech	S	C	intentional loanword online
+wifi	ဝိုင်ဖိုင်	tech	S	C	intentional loanword wifi
+email	အီးမေးလ်	tech	S	C	intentional loanword email
+video	ဗီဒီယို	tech	S	C	intentional loanword video
+datpone	ဓာတ်ပုံ	tech	S	C	photo
+kanmara	ကင်မရာ	tech	S	C	camera loanword
+batri	ဘက်ထရီ	tech	S	C	battery loanword
+chaja	ချာဂျာ	tech	S	C	charger loanword
+myetnarpyin	မျက်နှာပြင်	tech	S	C	screen
+sakawwet	စကားဝှက်	tech	S	C	password
+akaung	အကောင့်	tech	S	C	account
+daunlote	ဒေါင်းလုဒ်	tech	S	C	download loanword
+aplote	အပ်လုဒ်	tech	S	C	upload loanword
+aap	အက်ပ်	tech	S	C	app loanword
+okay	အိုကေ	chat	S	C	intentional chat loanword အိုကေ
+sayar	ဆရာ	school	S	C	teacher
+sayama	ဆရာမ	school	S	C	female teacher
+batskarr	ဘတ်စ်ကား	travel	S	C	bus; English bus omitted
+teksi	တက္စီ	travel	S	C	taxi loanword
+layyin	လေယာဉ်	travel	S	C	airplane
+yahta	ရထား	travel	S	C	train
+thinbaw	သင်္ဘော	travel	S	C	ship
+saingkel	ဆိုင်ကယ်	travel	S	C	motorcycle
+setbee	စက်ဘီး	travel	S	C	bicycle
+hotel	ဟိုတယ်	travel	S	C	intentional loanword hotel
+letmat	လက်မှတ်	travel	S	C	ticket
+khayi	ခရီး	travel	S	C	journey
+khayithwa	ခရီးသွား	travel	S	C	travel
+layhsate	လေဆိပ်	travel	S	C	airport
+butar	ဘူတာ	travel	S	C	station
+naypyitaw	နေပြည်တော်	place	S	C	Naypyidaw
+pagan	ပုဂံ	place	S	C	Bagan
+pathein	ပုသိမ်	place	S	C	Pathein
+taunggyi	တောင်ကြီး	place	S	C	Taunggyi
+bago	ပဲခူး	place	S	C	Bago
+magway	မကွေး	place	S	C	Magway
+sagaing	စစ်ကိုင်း	place	S	C	Sagaing
+mawlamyaing	မော်လမြိုင်	place	S	C	Mawlamyine
+lashio	လားရှိုး	place	S	C	Lashio
+sittwe	စစ်တွေ	place	S	C	Sittwe
+myeik	မြိတ်	place	S	C	Myeik
+yakhine	ရခိုင်	place	S	C	Rakhine
+shan	ရှမ်း	place	S	C	Shan
+kachin	ကချင်	place	S	C	Kachin
+kayin	ကရင်	place	S	C	Kayin
+kayah	ကယား	place	S	C	Kayah
+mun	မွန်	place	S	C	Mon
+chinn	ချင်း	place	S	C	Chin; chin remains want
+nya	ည	time	S	C	night
+nyanay	ညနေ	time	S	C	evening
+naylel	နေ့လယ်	time	S	C	noon
+titpat	တစ်ပတ်	time	S	C	one week
+lah	လ	time	S	C	month
+yak	ရက်	time	S	C	day of month
+naukhma	နောက်မှာ	place	S	C	behind at
+ashaehma	အရှေ့မှာ	place	S	C	in front
+aukma	အောက်မှာ	place	S	C	below at
+athethma	အထက်မှာ	place	S	C	above at
+htaehma	ထဲမှာ	place	S	C	inside at
+seh	ဆေလ်	number	S	C	ten
+hnitse	နှစ်ဆေလ်	number	S	C	twenty
+thonese	သုံးဆေလ်	number	S	C	thirty
+layseh	လေးဆေလ်	number	S	C	forty
+ngarrseh	ငါးဆေလ်	number	S	C	fifty
+chaukseh	ခြောက်ဆေလ်	number	S	C	sixty
+kuhnitseh	ခုနှစ်ဆေလ်	number	S	C	seventy
+shiteseh	ရှစ်ဆေလ်	number	S	C	eighty
+koeseh	ကိုးဆေလ်	number	S	C	ninety
+titra	တစ်ရာ	number	S	C	one hundred
+tithaung	တစ်ထောင်	number	S	C	one thousand
+thaung	သောင်း	number	S	C	ten thousand
+thein	သိန်း	number	S	C	hundred thousand
+thunja	သုည	number	S	C	zero
+taningganwe	တနင်္ဂနွေ	time	S	C	Sunday
+tananla	တနင်္လာ	time	S	C	Monday
+ingar	အင်္ဂါ	time	S	C	Tuesday
+botdahhu	ဗုဒ္ဓဟူး	time	S	C	Wednesday
+kyathabaday	ကြာသပတေး	time	S	C	Thursday
+thaukkya	သောကြာ	time	S	C	Friday
+sanay	စနေ	time	S	C	Saturday
+zannawari	ဇန်နဝါရီ	time	S	C	January
+phayphawwari	ဖေဖော်ဝါရီ	time	S	C	February
+maat	မတ်	time	S	C	March; mat omitted
+eipri	ဧပြီ	time	S	C	April
+maye	မေ	time	S	C	May month; may omitted
+zun	ဇွန်	time	S	C	June
+zulain	ဇူလိုင်	time	S	C	July
+augote	ဩဂုတ်	time	S	C	August
+setinba	စက်တင်ဘာ	time	S	C	September
+aukttoba	အောက်တိုဘာ	time	S	C	October
+nowinba	နိုဝင်ဘာ	time	S	C	November
+dizinba	ဒီဇင်ဘာ	time	S	C	December
+moe	မိုး	weather	S	C	rain
+moeywa	မိုးရွာ	weather	S	C	to rain
+moeywatal	မိုးရွာတယ်	weather	S	C	it is raining
+naytha	နေသာ	weather	S	C	sunny
+leik	လေ	weather	S	C	wind
+leikgyi	လေကြီး	weather	S	C	strong wind
+moeone	မိုးအုံ့	weather	S	C	cloudy
+hnint	နှင်း	weather	S	C	mist dew
+sayawun	ဆရာဝန်	health	S	C	doctor
+hsaykhana	ဆေးခန်း	health	S	C	clinic
+aphya	အဖျား	health	S	C	fever
+chaungsote	ချောင်းဆိုး	health	S	C	cough
+bitekna	ဗိုက်နာ	health	S	C	stomachache
+khaungna	ခေါင်းနာ	health	S	C	headache
+kyanma	ကျန်းမာ	health	S	C	healthy
+kyanmayay	ကျန်းမာရေး	health	S	C	health
+arnhe	အားနည်း	health	S	C	weak
+argyi	အားကြီး	health	S	C	strong
+naattal	နာတယ်	health	S	C	it hurts
+ana	အနာ	health	S	C	wound
+hsaypya	ဆေးပြား	health	S	C	pill
+hsaythauk	ဆေးသောက်	health	S	C	take medicine
+nawpar	နော်ပါ	chat	S	C	softener polite
+ngalee	ငါလည်း	chat	S	C	me too
+thulee	သူလည်း	chat	S	C	him too
+hotehote	ဟုတ်ဟုတ်	chat	S	C	yes yes
+mahotebu	မဟုတ်ဘူး	chat	S	C	no it is not
+mashithay	မရှိသေး	chat	S	C	not yet
+lotepi	လုပ်ပြီ	chat	S	C	already did
+pyawpi	ပြောပြီ	chat	S	C	already said
+eikpi	အိပ်ပြီ	chat	S	C	already asleep
+yaukpi	ရောက်ပြီ	chat	S	C	already arrived
+saungpar	စောင့်ပါ	chat	S	C	please wait
+saungmal	စောင့်မယ်	chat	S	C	will wait
+phatpar	ဖတ်ပါ	chat	S	C	please read
+kyipar	ကြည့်ပါ	chat	S	C	please look
+narkaungpar	နားထောင်ပါ	chat	S	C	please listen
+welpar	ဝယ်ပါ	chat	S	C	please buy
+pazopar	ပို့ပါ	chat	S	C	please send
+khawpar	ခေါ်ပါ	chat	S	C	please call
+khawmal	ခေါ်မယ်	chat	S	C	will call
+twenaw	တွေ့နော်	chat	S	C	see you okay
+einthwa	အိမ်သွား	phrase	S	C	go home
+kyaungthwa	ကျောင်းသွား	phrase	S	C	go to school
+zaythwa	ဈေးသွား	phrase	S	C	go to market
+yaythauk	ရေသောက်	phrase	S	C	drink water
+htaminsar	ထမိန်းစား	phrase	S	C	eat a meal
+thaukchin	သောက်ချင်	phrase	S	C	want to drink
+eikchin	အိပ်ချင်	phrase	S	C	want to sleep
+kasarchin	ကစားချင်	phrase	S	C	want to play
+kyichin	ကြည့်ချင်	phrase	S	C	want to watch
+phatchin	ဖတ်ချင်	phrase	S	C	want to read
+pell	ပဲ	particle	S	C	just only
+toae	တော့	particle	S	C	then so; tone omitted (English)
+lyee	လည်း	particle	S	C	also
+soee	စေ	particle	N	C	causative; incomplete alone
+kyundor	ကျွန်တော်	pronoun	S	V	aw/or of kyundaw	kyundaw
+phayphae	ဖေဖေ	family	S	V	ae of phayphay	phayphay
+maymae	မေမေ	family	S	V	ae of maymay	maymay
+wele	ဝယ်	verb	S	V	e spelling of wel	wel
+thame	သမီး	family	S	V	dropped e of thamee	thamee
+akoo	အကို	family	S	V	doubled o of ako	ako
+sayarr	ဆရာ	school	S	V	doubled r of sayar	sayar
+emai	အီးမေးလ်	tech	S	V	dropped l of email	email
+wifii	ဝိုင်ဖိုင်	tech	S	V	doubled i of wifi	wifi
+teksii	တက္စီ	travel	S	V	doubled i of teksi	teksi
+hoteel	ဟိုတယ်	travel	S	V	doubled e of hotel	hotel
+naypyidaw	နေပြည်တော်	place	S	V	i/y of naypyitaw	naypyitaw
+bagan	ပုဂံ	place	S	V	b/p of pagan	pagan

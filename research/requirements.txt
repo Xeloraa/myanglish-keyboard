@@ -1,0 +1,2 @@
+# MyanglishNorm tooling uses the Python 3 standard library only.
+# No pip packages are required for Phase A scripts or tests.

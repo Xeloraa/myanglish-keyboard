@@ -1,0 +1,211 @@
+# Phase 6 hand-curated development lexicon. Not an imported dictionary.
+# pattern	myanmar	category	S|N	C|V	note	[canon]
+kyundaw	ကျွန်တော်	pronoun	S	C	I polite masculine
+kyunma	ကျွန်မ	pronoun	S	C	I polite feminine
+koy	ကိုယ်	pronoun	S	C	oneself; ko omitted as unsafe
+athu	အသူ	pronoun	S	C	that person
+yaukya	ယောက်ျား	pronoun	S	C	man
+meinmalay	မိန်းမလေး	pronoun	S	C	young woman
+kalegyi	ကလေးကြီး	pronoun	S	C	older child
+lulay	လူလေး	pronoun	S	C	young person
+lugyi	လူကြီး	pronoun	S	C	adult
+chitthu	ချစ်သူ	pronoun	S	C	sweetheart
+khinbyardoh	ခင်ဗျားတို့	pronoun	S	C	you plural polite
+shindoh	ရှင်တို့	pronoun	S	C	you plural
+minnmyar	မင်းတို့	pronoun	S	C	you plural informal
+ngadaw	ငါ့	pronoun	S	C	my informal possessive
+thumyar	သူများ	pronoun	S	C	other people
+lumyar	လူများ	pronoun	S	C	people
+ako	အကို	family	S	C	elder brother
+ama	အမ	family	S	C	elder sister
+nyi	ညီ	family	S	C	younger brother
+nyima	ညီမ	family	S	C	younger sister
+thamee	သမီး	family	S	C	daughter
+aphwa	အဖွား	family	S	C	grandmother
+aphoh	အဖိုး	family	S	C	grandfather
+maya	မယား	family	S	C	wife
+lin	လင်	family	S	C	husband
+einhtaung	အိမ်ထောင်	family	S	C	household
+phayphay	ဖေဖေ	family	S	C	dad chat
+maymay	မေမေ	family	S	C	mom chat
+wunkwe	ဝမ်းကွဲ	family	S	C	cousin
+daw	ဒေါ်	family	S	C	aunt prefix
+dawgyi	ဒေါ်ကြီး	family	S	C	elder aunt
+tharrlay	သားလေး	family	S	C	little son
+thameelay	သမီးလေး	family	S	C	little daughter
+akolay	အကိုလေး	family	S	C	young brother-address
+amalay	အမလေး	family	S	C	young sister-address
+nyilay	ညီလေး	family	S	C	little younger brother
+nyimalay	ညီမလေး	family	S	C	little younger sister
+mway	မွေး	family	S	C	be born
+mwaynay	မွေးနေ့	family	S	C	birthday
+thway	သွေး	family	S	C	blood kin
+bathu	ဘယ်သူ	question	S	C	who whole phrase
+bathuleh	ဘယ်သူလဲ	question	S	C	who is it
+banay	ဘယ်နေ့	question	S	C	which day
+baachin	ဘယ်အချိန်	question	S	C	what time
+badwin	ဘယ်တုန်း	question	S	C	when spoken
+barlote	ဘာလုပ်	question	S	C	what doing
+barphyit	ဘာဖြစ်	question	S	C	what happened
+barloe	ဘာလို	question	S	C	what is needed
+baphyitleh	ဘာဖြစ်လဲ	question	S	C	what is wrong
+nale	နားလည်	verb	S	C	understand
+nalepar	နားလည်ပါ	phrase	S	C	I understand
+nalelarr	နားလည်လား	question	S	C	do you understand
+name	နာမည်	noun	S	C	intentional Myanglish for နာမည်
+pyawlone	ပြောပြ	verb	S	C	tell explain
+lotepay	လုပ်ပေး	verb	S	C	please do
+sarnaw	စားနော်	phrase	S	C	eat okay
+thwanaw	သွားနော်	phrase	S	C	go okay
+hotepar	ဟုတ်ပါ	phrase	S	C	yes polite
+mahotepar	မဟုတ်ပါ	phrase	S	C	no polite
+mashipar	မရှိပါ	phrase	S	C	do not have polite
+mashibu	မရှိဘူး	phrase	S	C	do not have
+mathi	မသိ	phrase	S	C	do not know
+malote	မလုပ်	phrase	S	C	do not do
+masar	မစား	phrase	S	C	do not eat
+mathwa	မသွား	phrase	S	C	do not go
+mapyaw	မပြော	phrase	S	C	do not say
+machin	မချင်	phrase	S	C	do not want
+lapar	လာပါ	phrase	S	C	please come
+latal	လာတယ်	phrase	S	C	is coming
+lachin	လာချင်	phrase	S	C	want to come
+lamal	လာမယ်	phrase	S	C	will come
+lapi	လာပြီ	phrase	S	C	has come
+yatal	ရတယ်	phrase	S	C	got it
+yamal	ရမယ်	phrase	S	C	will get
+yapi	ရပြီ	phrase	S	C	already got
+tawtal	တော်တယ်	phrase	S	C	good enough
+kaungtal	ကောင်းတယ်	phrase	S	C	it is good
+sotetal	ဆိုးတယ်	phrase	S	C	it is bad
+twapar	တွေ့ပါ	phrase	S	C	see you polite
+twamal	တွေ့မယ်	phrase	S	C	will meet
+thwapi	သွားပြီ	phrase	S	C	already left
+lotechin	လုပ်ချင်	phrase	S	C	want to do
+pyawchin	ပြောချင်	phrase	S	C	want to say
+pyawpar	ပြောပါ	phrase	S	C	please speak
+naintal	နိုင်တယ်	phrase	S	C	can
+nainmal	နိုင်မယ်	phrase	S	C	will be able
+thital	သိတယ်	phrase	S	C	I know
+tawpar	တော်ပါ	phrase	S	C	that is enough
+taungpan	တောင်းပန်	phrase	S	C	apologize
+taungpanpar	တောင်းပန်ပါ	phrase	S	C	sorry polite
+kyayzupar	ကျေးဇူးပါ	phrase	S	C	thanks polite
+phat	ဖတ်	verb	S	C	read
+yaye	ရေး	verb	S	C	write; yay remains water
+kyi	ကြည့်	verb	S	C	look; gyi remains big
+narkaung	နားထောင်	verb	S	C	listen
+pya	ပြ	verb	S	C	show
+htar	ထား	verb	S	C	put keep
+htain	ထိုင်	verb	S	C	sit
+yat	ရပ်	verb	S	C	stop stand
+eik	အိပ်	verb	S	C	sleep
+noe	နိုး	verb	S	C	wake
+yauk	ရောက်	verb	S	C	arrive
+saung	စောင့်	verb	S	C	wait
+sha	ရှာ	verb	S	C	search
+wel	ဝယ်	verb	S	C	buy
+yaung	ရောင်း	verb	S	C	sell
+phwint	ဖွင့်	verb	S	C	open
+pate	ပိတ်	verb	S	C	close
+saten	စတင်	verb	S	C	start
+kasar	ကစား	verb	S	C	play
+ngo	ငို	verb	S	C	cry
+yel	ရယ်	verb	S	C	laugh
+pyin	ပြင်	verb	S	C	fix prepare
+chetpyote	ချက်ပြုတ်	verb	S	C	cook
+kyaw	ကြော်	verb	S	C	fry
+pyote	ပြုတ်	verb	S	C	boil
+saykyaw	ဆေးကြော	verb	S	C	wash
+loat	လိုအပ်	verb	S	C	need
+mwayt	မေ့	verb	S	C	forget; may omitted
+hman	မှန်	adjective	S	C	correct
+hmarr	မှား	adjective	S	C	wrong
+khanza	ခံစား	verb	S	C	feel
+khwint	ခွင့်	noun	S	C	permission
+tain	တည်	verb	S	C	build exist
+twet	တွက်	verb	S	C	calculate
+sinsar	စဉ်းစား	verb	S	C	think
+yuu	ယူ	verb	S	C	take
+yuuthwa	ယူသွား	verb	S	C	take away
+pazo	ပို့	verb	S	C	send
+winlar	ဝင်လာ	verb	S	C	come in
+htwatthwa	ထွက်သွား	verb	S	C	go out
+pyanthwa	ပြန်သွား	verb	S	C	go back
+pyanlar	ပြန်လာ	verb	S	C	come back
+akuanyi	အကူအညီ	noun	S	C	help
+kuunyi	ကူညီ	verb	S	C	assist
+taung	တောင်း	verb	S	C	request
+laite	လိုက်	verb	S	C	follow along; lite omitted (English)
+lain	လည်	verb	S	C	go around
+thauk	သောက်	verb	S	C	drink
+shu	ရှူ	verb	S	C	breathe
+shout	ရှုပ်	adjective	S	C	messy
+khate	ခတ်	verb	S	C	hit
+hto	ထိုး	verb	S	C	poke
+khote	ခုတ်	verb	S	C	chop
+pyet	ပျက်	verb	S	C	break
+pyetthwa	ပျက်သွား	verb	S	C	broke
+pout	ပေါက်	verb	S	C	burst
+hsote	ဆုတ်	verb	S	C	retreat
+htein	ထိန်း	verb	S	C	control
+hti	ထိ	verb	S	C	touch
+sann	စမ်း	verb	S	C	try
+tantal	တန်တယ်	phrase	S	C	worth it
+mhat	မှတ်	verb	S	C	note
+mhatmin	မှတ်မိ	verb	S	C	remember
+mhatminlar	မှတ်မိလား	question	S	C	do you remember
+shinpya	ရှင်းပြ	verb	S	C	explain
+seikwintsa	စိတ်ဝင်စား	verb	S	C	be interested
+phyuay	ပြုလုပ်	verb	S	C	perform
+thay	သေး	adjective	S	C	small
+kyal	ကျယ်	adjective	S	C	wide
+kyin	ကျဉ်း	adjective	S	C	narrow
+shay	ရှည်	adjective	S	C	long
+toh	တို	adjective	S	C	short
+nway	နွေး	adjective	S	C	warm
+chan	ချမ်း	adjective	S	C	cold
+putal	ပူတယ်	adjective	S	C	is hot
+ayetal	အေးတယ်	adjective	S	C	is cool
+myanmyan	မြန်မြန်	adjective	S	C	quickly
+hnay	နှေး	adjective	S	C	slow
+waye	ဝေး	adjective	S	C	far; way omitted (English)
+nital	နီးတယ်	adjective	S	C	is near
+chaw	ချော	adjective	S	C	smooth pretty
+nyan	ညံ့	adjective	S	C	poor quality
+lwe	လွယ်	adjective	S	C	easy
+khet	ခက်	adjective	S	C	difficult
+athit	အသစ်	adjective	S	C	new
+ahaung	အဟောင်း	adjective	S	C	old thing
+hlapa	လှပ	adjective	S	C	beautiful
+ayaygyi	အရေးကြီး	adjective	S	C	important
+myar	များ	adjective	S	C	many
+nashae	နည်း	adjective	S	C	few
+lalone	လုံလောက်	adjective	S	C	sufficient
+shitepya	ရှင်း	adjective	S	C	clear
+mashin	မရှင်း	adjective	S	C	unclear
+hmatsa	မှန်ကန်	adjective	S	C	correct
+alunn	အလွန်	adjective	S	C	very
+theik	သိပ်	adjective	S	C	very
+theikkaung	သိပ်ကောင်း	phrase	S	C	very good
+theiksote	သိပ်ဆိုး	phrase	S	C	very bad
+theikgyi	သိပ်ကြီး	phrase	S	C	very big
+theikhla	သိပ်လှ	phrase	S	C	very beautiful
+kaungkaung	ကောင်းကောင်း	adjective	S	C	well
+sotesote	ဆိုးဆိုး	adjective	S	C	badly
+seik	စိတ်	noun	S	C	mind
+seikso	စိတ်ဆိုး	emotion	S	C	angry
+seikkaung	စိတ်ကောင်း	emotion	S	C	kind
+seikta	စိတ်တို	emotion	S	C	short-tempered
+seikshin	စိတ်ရှည်	emotion	S	C	patient
+wunthaa	ဝမ်းသာ	emotion	S	C	glad
+wunthaatal	ဝမ်းသာတယ်	phrase	S	C	I am glad
+wunnae	ဝမ်းနည်း	emotion	S	C	sad
+wunnaepar	ဝမ်းနည်းပါ	phrase	S	C	I am sorry
+chit	ချစ်	emotion	S	C	love
+chitpar	ချစ်တယ်	phrase	S	C	love you spoken
+maung	မုန်း	emotion	S	C	hate
+kyauk	ကြောက်	emotion	S	C	fear
+kyauktal	ကြောက်တယ်	phrase	S	C	I am scared
+akyin	အကျင့်	noun	S	C	habit
+

@@ -18,3 +18,5 @@ rootProject.name = "MyanglishKeyboard"
 
 include(":engine")
 include(":android")
+include(":research-adapter")
+project(":research-adapter").projectDir = file("research/engine-adapter")
