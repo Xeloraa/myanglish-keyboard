@@ -1,10 +1,24 @@
 # Myanglish
 
-A cross-platform keyboard designed for natural Burmese Myanglish input.
+An experimental keyboard for typing Burmese using Latin characters. The current implementation targets Android; the language engine is independent of Android.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/keyboard-dark.svg">
+  <img alt="Schematic of Latin keyboard input and the offline engine producing ranked Burmese Unicode candidates." src="docs/figures/keyboard-light.svg" width="760">
+</picture>
+
+<sub>Keyboard and engine schematic, not a device screenshot · <a href="docs/figures/draw_keyboard.cjs">figure source</a></sub>
+
+`mingalarpar` → မင်္ဂလာပါ
+
+[Language engine](engine/README.md) · [MyanglishNorm research](research/README.md) · [Build and test](#build)
+
 
 ## Current status
 
-Phase 5A — keyboard usability (letters + symbols, light/dark colors).
+Keyboard UI: Phase 5A — keyboard usability (letters + symbols, light/dark colors).
+
+The [engine documentation](engine/README.md) separately records Phase 6/6B vocabulary development. The [research infrastructure](research/README.md) has no collected human participant data yet.
 
 The engine is still a small development model. Physical-device testing has **not** been done.
 
