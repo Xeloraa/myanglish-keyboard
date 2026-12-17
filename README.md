@@ -7,7 +7,9 @@ An experimental keyboard for typing Burmese using Latin characters. The current 
   <img alt="Schematic of Latin keyboard input and the offline engine producing ranked Burmese Unicode candidates." src="docs/figures/keyboard-light.svg" width="760">
 </picture>
 
-<sub>Keyboard and engine schematic, not a device screenshot · <a href="docs/figures/draw_keyboard.cjs">figure source</a></sub>
+<sub>Keyboard and engine schematic, not a device screenshot · Full-size: <a href="docs/figures/keyboard-light.svg">light</a> / <a href="docs/figures/keyboard-dark.svg">dark</a> · <a href="docs/figures/draw_keyboard.cjs">source</a></sub>
+
+Latin input → normalise → dictionary lookup and token search → rank Burmese Unicode candidates.
 
 `mingalarpar` → မင်္ဂလာပါ
 
